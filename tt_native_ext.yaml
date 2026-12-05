@@ -5,8 +5,8 @@
 # Issues: https://github.com/hagezi/dns-blocklists/issues
 # Disclaimer: https://github.com/hagezi/dns-blocklists/blob/main/README.md#disclaimer
 # Expires: 8 hours
-# Last modified: 30 Nov 2026 08:45 UTC
-# Version: 2026.1130.0845.16
+# Last modified: 04 Dec 2026 22:22 UTC
+# Version: 2026.1204.2222.55
 # Syntax: Domains Wildcard (without subdomains)
 # Number of entries: 1015
 #
@@ -333,6 +333,7 @@ payload:
   - DOMAIN-SUFFIX,vcl-brain.snssdk.com
   - DOMAIN-SUFFIX,xlog.snssdk.com
   - DOMAIN-SUFFIX,mon16-normal-alisg.tiktokv.com.www.sterenwifi.com
+  - DOMAIN-SUFFIX,rtlog17-normal-alisg.tiktokv.com.www.sterenwifi.com
   - DOMAIN-SUFFIX,ads.in.tiktok.com
   - DOMAIN-SUFFIX,ads.us.tiktok.com
   - DOMAIN-SUFFIX,ads-ttp2.us.tiktok.com
@@ -369,7 +370,6 @@ payload:
   - DOMAIN-SUFFIX,analytics16-normal-alisg.tiktok.com
   - DOMAIN-SUFFIX,business-api.tiktok.com
   - DOMAIN-SUFFIX,location.tiktok.com
-  - DOMAIN-SUFFIX,location-i18n.tiktok.com
   - DOMAIN-SUFFIX,mcs-i18n.tiktok.com
   - DOMAIN-SUFFIX,mcs-sg.tiktok.com
   - DOMAIN-SUFFIX,mcs-va.tiktok.com
