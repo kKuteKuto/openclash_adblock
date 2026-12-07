@@ -5,10 +5,10 @@
 # Issues: https://github.com/hagezi/dns-blocklists/issues
 # Disclaimer: https://github.com/hagezi/dns-blocklists/blob/main/README.md#disclaimer
 # Expires: 8 hours
-# Last modified: 06 Dec 2026 15:12 UTC
-# Version: 2026.1206.1512.02
+# Last modified: 06 Dec 2026 23:11 UTC
+# Version: 2026.1206.2311.47
 # Syntax: Domains Wildcard (without subdomains)
-# Number of entries: 702494
+# Number of entries: 702550
 #
 # OpenClash AdBlock: https://github.com/kkutekuto/openclash_adblock 
 
@@ -1435,6 +1435,7 @@ payload:
   - DOMAIN-SUFFIX,detective-slots.co.uk
   - DOMAIN-SUFFIX,dhlottery.co.kr
   - DOMAIN-SUFFIX,diamond7-casino.co.uk
+  - DOMAIN-SUFFIX,diamondcasino.co.uk
   - DOMAIN-SUFFIX,dieselwincasinos.co.uk
   - DOMAIN-SUFFIX,dirt2tidy.co.uk
   - DOMAIN-SUFFIX,discowincasino.co.uk
@@ -3792,7 +3793,6 @@ payload:
   - DOMAIN-SUFFIX,colombiapoker.com.co
   - DOMAIN-SUFFIX,colombiaslots.com.co
   - DOMAIN-SUFFIX,colossalbet.com.au
-  - DOMAIN-SUFFIX,come-bet365.com.cn
   - DOMAIN-SUFFIX,comfy-bet365.com.cn
   - DOMAIN-SUFFIX,completesportsbetting.com.au
   - DOMAIN-SUFFIX,compraraspiradoras.com.mx
@@ -7965,7 +7965,6 @@ payload:
   - DOMAIN-SUFFIX,0063.bet
   - DOMAIN-SUFFIX,00630.casino
   - DOMAIN-SUFFIX,006364.com
-  - DOMAIN-SUFFIX,006489.com
   - DOMAIN-SUFFIX,0066-bet.co
   - DOMAIN-SUFFIX,0066-bet.net
   - DOMAIN-SUFFIX,00661577.com
@@ -11691,6 +11690,7 @@ payload:
   - DOMAIN-SUFFIX,1010slots.com
   - DOMAIN-SUFFIX,10111.casino
   - DOMAIN-SUFFIX,101126.casino
+  - DOMAIN-SUFFIX,10112bets10.com
   - DOMAIN-SUFFIX,10113.vip
   - DOMAIN-SUFFIX,10115220.com
   - DOMAIN-SUFFIX,10125bets10.com
@@ -14891,6 +14891,7 @@ payload:
   - DOMAIN-SUFFIX,123962.com
   - DOMAIN-SUFFIX,123970.com
   - DOMAIN-SUFFIX,123973.com
+  - DOMAIN-SUFFIX,1239joycasino.com
   - DOMAIN-SUFFIX,1239truvabet.com
   - DOMAIN-SUFFIX,123a.casino
   - DOMAIN-SUFFIX,123ab.casino
@@ -16638,6 +16639,7 @@ payload:
   - DOMAIN-SUFFIX,13bet-br.com
   - DOMAIN-SUFFIX,13bet-s.com
   - DOMAIN-SUFFIX,13bet999.vip
+  - DOMAIN-SUFFIX,13betitall7.com
   - DOMAIN-SUFFIX,13bets.biz
   - DOMAIN-SUFFIX,13bets.express
   - DOMAIN-SUFFIX,13bets.win
@@ -19415,6 +19417,7 @@ payload:
   - DOMAIN-SUFFIX,1777casino.com
   - DOMAIN-SUFFIX,1777casino.world
   - DOMAIN-SUFFIX,1777ky.com
+  - DOMAIN-SUFFIX,1777w.com
   - DOMAIN-SUFFIX,1778bets10-lisansli.com
   - DOMAIN-SUFFIX,1778bets10-resmi.com
   - DOMAIN-SUFFIX,1778bets10tr-resmi.com
@@ -22149,6 +22152,7 @@ payload:
   - DOMAIN-SUFFIX,1go-casino-slotsmsk5.top
   - DOMAIN-SUFFIX,1go-casino-slotsmsk6.top
   - DOMAIN-SUFFIX,1go-casino-slotsmsk8.top
+  - DOMAIN-SUFFIX,1go-casino-slotsmsk9.top
   - DOMAIN-SUFFIX,1go-casino-snjat5.ru
   - DOMAIN-SUFFIX,1go-casino-sochi1.top
   - DOMAIN-SUFFIX,1go-casino-sochi3.top
@@ -22237,6 +22241,7 @@ payload:
   - DOMAIN-SUFFIX,1go-casinoonline-msk69.top
   - DOMAIN-SUFFIX,1go-casinoonline-msk70.top
   - DOMAIN-SUFFIX,1go-casinoonline-msk75.top
+  - DOMAIN-SUFFIX,1go-casinoonline-msk76.top
   - DOMAIN-SUFFIX,1go-casinoonline-msk77.top
   - DOMAIN-SUFFIX,1go-casinoonline-msk79.top
   - DOMAIN-SUFFIX,1go-casinoonline-msk81.top
@@ -22283,6 +22288,8 @@ payload:
   - DOMAIN-SUFFIX,1gocasino-401.top
   - DOMAIN-SUFFIX,1gocasino-4058.top
   - DOMAIN-SUFFIX,1gocasino-4067.top
+  - DOMAIN-SUFFIX,1gocasino-4068.top
+  - DOMAIN-SUFFIX,1gocasino-4069.top
   - DOMAIN-SUFFIX,1gocasino-4071.top
   - DOMAIN-SUFFIX,1gocasino-5050.top
   - DOMAIN-SUFFIX,1gocasino-5054.top
@@ -22315,6 +22322,8 @@ payload:
   - DOMAIN-SUFFIX,1gocasino-dom6.top
   - DOMAIN-SUFFIX,1gocasino-dom7.top
   - DOMAIN-SUFFIX,1gocasino-doma2.top
+  - DOMAIN-SUFFIX,1gocasino-doma4.top
+  - DOMAIN-SUFFIX,1gocasino-doma5.top
   - DOMAIN-SUFFIX,1gocasino-fkie2.buzz
   - DOMAIN-SUFFIX,1gocasino-germany.com
   - DOMAIN-SUFFIX,1gocasino-in2.top
@@ -22359,6 +22368,7 @@ payload:
   - DOMAIN-SUFFIX,1gocasino-podel6.top
   - DOMAIN-SUFFIX,1gocasino-podel7.top
   - DOMAIN-SUFFIX,1gocasino-podel8.top
+  - DOMAIN-SUFFIX,1gocasino-podel9.top
   - DOMAIN-SUFFIX,1gocasino-pt.com
   - DOMAIN-SUFFIX,1gocasino-ptppey4.ru
   - DOMAIN-SUFFIX,1gocasino-rosdy4.ru
@@ -29748,11 +29758,9 @@ payload:
   - DOMAIN-SUFFIX,1xbet-0f1k.top
   - DOMAIN-SUFFIX,1xbet-0f1l.top
   - DOMAIN-SUFFIX,1xbet-0f1m.top
-  - DOMAIN-SUFFIX,1xbet-0f1n.top
   - DOMAIN-SUFFIX,1xbet-0f1o.top
   - DOMAIN-SUFFIX,1xbet-0f1p.top
   - DOMAIN-SUFFIX,1xbet-0f1q.top
-  - DOMAIN-SUFFIX,1xbet-0f1r.top
   - DOMAIN-SUFFIX,1xbet-0f1s.top
   - DOMAIN-SUFFIX,1xbet-0f3lf.cyou
   - DOMAIN-SUFFIX,1xbet-0f4.top
@@ -40238,7 +40246,6 @@ payload:
   - DOMAIN-SUFFIX,1xbet-en.bid
   - DOMAIN-SUFFIX,1xbet-en.mobi
   - DOMAIN-SUFFIX,1xbet-en.space
-  - DOMAIN-SUFFIX,1xbet-en-apk.com
   - DOMAIN-SUFFIX,1xbet-en-espana.com
   - DOMAIN-SUFFIX,1xbet-en11.mobi
   - DOMAIN-SUFFIX,1xbet-en12.mobi
@@ -40552,7 +40559,6 @@ payload:
   - DOMAIN-SUFFIX,1xbet-etqy.top
   - DOMAIN-SUFFIX,1xbet-etqz.top
   - DOMAIN-SUFFIX,1xbet-etrb.top
-  - DOMAIN-SUFFIX,1xbet-etrm.top
   - DOMAIN-SUFFIX,1xbet-etrn.top
   - DOMAIN-SUFFIX,1xbet-etrr.top
   - DOMAIN-SUFFIX,1xbet-etrs.top
@@ -42158,7 +42164,6 @@ payload:
   - DOMAIN-SUFFIX,1xbet-g4mr.top
   - DOMAIN-SUFFIX,1xbet-g4ms.top
   - DOMAIN-SUFFIX,1xbet-g4mt.top
-  - DOMAIN-SUFFIX,1xbet-g4mu.top
   - DOMAIN-SUFFIX,1xbet-g4mx.top
   - DOMAIN-SUFFIX,1xbet-g4my.top
   - DOMAIN-SUFFIX,1xbet-g4mz.top
@@ -42249,6 +42254,7 @@ payload:
   - DOMAIN-SUFFIX,1xbet-games.casino
   - DOMAIN-SUFFIX,1xbet-games.click
   - DOMAIN-SUFFIX,1xbet-games.icu
+  - DOMAIN-SUFFIX,1xbet-games.ru
   - DOMAIN-SUFFIX,1xbet-games.top
   - DOMAIN-SUFFIX,1xbet-games-sg.com
   - DOMAIN-SUFFIX,1xbet-games-ve.com
@@ -42797,11 +42803,9 @@ payload:
   - DOMAIN-SUFFIX,1xbet-gl4h.top
   - DOMAIN-SUFFIX,1xbet-gl4j.top
   - DOMAIN-SUFFIX,1xbet-gl4l.top
-  - DOMAIN-SUFFIX,1xbet-gl4n.top
   - DOMAIN-SUFFIX,1xbet-gl4o.top
   - DOMAIN-SUFFIX,1xbet-gl4s.top
   - DOMAIN-SUFFIX,1xbet-gl4t.top
-  - DOMAIN-SUFFIX,1xbet-gl4u.top
   - DOMAIN-SUFFIX,1xbet-gl4x.top
   - DOMAIN-SUFFIX,1xbet-gl4y.top
   - DOMAIN-SUFFIX,1xbet-gl4z.top
@@ -46962,7 +46966,6 @@ payload:
   - DOMAIN-SUFFIX,1xbet-kasino-sloty.top
   - DOMAIN-SUFFIX,1xbet-kasino-sloty1.top
   - DOMAIN-SUFFIX,1xbet-kasino-sloty2.top
-  - DOMAIN-SUFFIX,1xbet-kasino-spin.com
   - DOMAIN-SUFFIX,1xbet-kasino-top1.top
   - DOMAIN-SUFFIX,1xbet-kasino-top2.top
   - DOMAIN-SUFFIX,1xbet-kasino-top3.top
@@ -54098,7 +54101,6 @@ payload:
   - DOMAIN-SUFFIX,1xbet-pk6k.top
   - DOMAIN-SUFFIX,1xbet-pk6l.top
   - DOMAIN-SUFFIX,1xbet-pk6m.top
-  - DOMAIN-SUFFIX,1xbet-pk6n.top
   - DOMAIN-SUFFIX,1xbet-pk6o.top
   - DOMAIN-SUFFIX,1xbet-pk6p.top
   - DOMAIN-SUFFIX,1xbet-pk6q.top
@@ -60617,7 +60619,6 @@ payload:
   - DOMAIN-SUFFIX,1xbet-twt53.cfd
   - DOMAIN-SUFFIX,1xbet-twua.top
   - DOMAIN-SUFFIX,1xbet-twwc.top
-  - DOMAIN-SUFFIX,1xbet-twxv.click
   - DOMAIN-SUFFIX,1xbet-twzc.top
   - DOMAIN-SUFFIX,1xbet-tx.xyz
   - DOMAIN-SUFFIX,1xbet-tx-c5jvm.click
@@ -62153,6 +62154,7 @@ payload:
   - DOMAIN-SUFFIX,1xbet-vhod2.ru
   - DOMAIN-SUFFIX,1xbet-vhod24.ru
   - DOMAIN-SUFFIX,1xbet-vhod3.ru
+  - DOMAIN-SUFFIX,1xbet-vhodofficial-xbet.ru
   - DOMAIN-SUFFIX,1xbet-vhos.top
   - DOMAIN-SUFFIX,1xbet-vhr35.buzz
   - DOMAIN-SUFFIX,1xbet-vhr56.cam
@@ -62699,6 +62701,7 @@ payload:
   - DOMAIN-SUFFIX,1xbet-vsx31.top
   - DOMAIN-SUFFIX,1xbet-vsy51.buzz
   - DOMAIN-SUFFIX,1xbet-vsy61.sbs
+  - DOMAIN-SUFFIX,1xbet-vtb.top
   - DOMAIN-SUFFIX,1xbet-vtb13.buzz
   - DOMAIN-SUFFIX,1xbet-vtc55.cam
   - DOMAIN-SUFFIX,1xbet-vtc56.cam
@@ -63672,6 +63675,7 @@ payload:
   - DOMAIN-SUFFIX,1xbet-wp15r.top
   - DOMAIN-SUFFIX,1xbet-wpa.top
   - DOMAIN-SUFFIX,1xbet-wpa98.cam
+  - DOMAIN-SUFFIX,1xbet-wpb.top
   - DOMAIN-SUFFIX,1xbet-wpc.top
   - DOMAIN-SUFFIX,1xbet-wpc99.cfd
   - DOMAIN-SUFFIX,1xbet-wpd.top
@@ -66208,7 +66212,6 @@ payload:
   - DOMAIN-SUFFIX,1xbet-z5jp.top
   - DOMAIN-SUFFIX,1xbet-z5jq.top
   - DOMAIN-SUFFIX,1xbet-z5js.top
-  - DOMAIN-SUFFIX,1xbet-z5jt.top
   - DOMAIN-SUFFIX,1xbet-z5jy.top
   - DOMAIN-SUFFIX,1xbet-z5ka.top
   - DOMAIN-SUFFIX,1xbet-z5kc.top
@@ -67769,6 +67772,7 @@ payload:
   - DOMAIN-SUFFIX,1xbet3.top
   - DOMAIN-SUFFIX,1xbet30.com
   - DOMAIN-SUFFIX,1xbet30.top
+  - DOMAIN-SUFFIX,1xbet300.ru
   - DOMAIN-SUFFIX,1xbet3016.buzz
   - DOMAIN-SUFFIX,1xbet305.lol
   - DOMAIN-SUFFIX,1xbet306-megadep.top
@@ -68028,6 +68032,7 @@ payload:
   - DOMAIN-SUFFIX,1xbet5.ru
   - DOMAIN-SUFFIX,1xbet5-casino.top
   - DOMAIN-SUFFIX,1xbet50.com
+  - DOMAIN-SUFFIX,1xbet50.ru
   - DOMAIN-SUFFIX,1xbet5000.top
   - DOMAIN-SUFFIX,1xbet501.com
   - DOMAIN-SUFFIX,1xbet503.com
@@ -69398,6 +69403,7 @@ payload:
   - DOMAIN-SUFFIX,1xbetcasino66.ru
   - DOMAIN-SUFFIX,1xbetcasino70.com
   - DOMAIN-SUFFIX,1xbetcasino71.online
+  - DOMAIN-SUFFIX,1xbetcasino717.ru
   - DOMAIN-SUFFIX,1xbetcasino77.buzz
   - DOMAIN-SUFFIX,1xbetcasino77.com
   - DOMAIN-SUFFIX,1xbetcasino77.top
@@ -69405,6 +69411,7 @@ payload:
   - DOMAIN-SUFFIX,1xbetcasino777fr.com
   - DOMAIN-SUFFIX,1xbetcasino78.com
   - DOMAIN-SUFFIX,1xbetcasino786.com
+  - DOMAIN-SUFFIX,1xbetcasino818.ru
   - DOMAIN-SUFFIX,1xbetcasino82.online
   - DOMAIN-SUFFIX,1xbetcasino885.club
   - DOMAIN-SUFFIX,1xbetcasino888.ru
@@ -69440,6 +69447,7 @@ payload:
   - DOMAIN-SUFFIX,1xbetcasinoo.top
   - DOMAIN-SUFFIX,1xbetcasinoo.website
   - DOMAIN-SUFFIX,1xbetcasinoonline.net
+  - DOMAIN-SUFFIX,1xbetcasinoonline.ru
   - DOMAIN-SUFFIX,1xbetcasinoph.com
   - DOMAIN-SUFFIX,1xbetcasinophilippines.com
   - DOMAIN-SUFFIX,1xbetcasinoportugal.com
@@ -75160,6 +75168,7 @@ payload:
   - DOMAIN-SUFFIX,1xslots-uwk.top
   - DOMAIN-SUFFIX,1xslots-uxc.top
   - DOMAIN-SUFFIX,1xslots-uxj.top
+  - DOMAIN-SUFFIX,1xslots-uy.top
   - DOMAIN-SUFFIX,1xslots-uz.com
   - DOMAIN-SUFFIX,1xslots-v36.top
   - DOMAIN-SUFFIX,1xslots-vai.top
@@ -77521,6 +77530,7 @@ payload:
   - DOMAIN-SUFFIX,2138kf.com
   - DOMAIN-SUFFIX,2138ky.com
   - DOMAIN-SUFFIX,2138vip.com
+  - DOMAIN-SUFFIX,213933.com
   - DOMAIN-SUFFIX,2139ky.com
   - DOMAIN-SUFFIX,213bet.casino
   - DOMAIN-SUFFIX,213blackjack.com
@@ -81284,6 +81294,7 @@ payload:
   - DOMAIN-SUFFIX,241654.cc
   - DOMAIN-SUFFIX,241664.cc
   - DOMAIN-SUFFIX,241681.cc
+  - DOMAIN-SUFFIX,241683.cc
   - DOMAIN-SUFFIX,241684.cc
   - DOMAIN-SUFFIX,241685.cc
   - DOMAIN-SUFFIX,241686.cc
@@ -94981,7 +94992,6 @@ payload:
   - DOMAIN-SUFFIX,4143bets10tr.com
   - DOMAIN-SUFFIX,4144-casino.buzz
   - DOMAIN-SUFFIX,4144p.com
-  - DOMAIN-SUFFIX,41456.org
   - DOMAIN-SUFFIX,414748.cc
   - DOMAIN-SUFFIX,4149.net
   - DOMAIN-SUFFIX,414casinobeton.com
@@ -100866,6 +100876,12 @@ payload:
   - DOMAIN-SUFFIX,5205310.com
   - DOMAIN-SUFFIX,520544.com
   - DOMAIN-SUFFIX,5207.casino
+  - DOMAIN-SUFFIX,520706.com
+  - DOMAIN-SUFFIX,520721.com
+  - DOMAIN-SUFFIX,520725.com
+  - DOMAIN-SUFFIX,520726.com
+  - DOMAIN-SUFFIX,520727.com
+  - DOMAIN-SUFFIX,520729.com
   - DOMAIN-SUFFIX,520783.com
   - DOMAIN-SUFFIX,520785.com
   - DOMAIN-SUFFIX,520801.com
@@ -100978,6 +100994,7 @@ payload:
   - DOMAIN-SUFFIX,52214.com
   - DOMAIN-SUFFIX,5222109.com
   - DOMAIN-SUFFIX,52221v.com
+  - DOMAIN-SUFFIX,522353.com
   - DOMAIN-SUFFIX,522551.com
   - DOMAIN-SUFFIX,52257.casino
   - DOMAIN-SUFFIX,52259.casino
@@ -101919,6 +101936,7 @@ payload:
   - DOMAIN-SUFFIX,543bet-9.com
   - DOMAIN-SUFFIX,543bet1x.com
   - DOMAIN-SUFFIX,543bets10.com
+  - DOMAIN-SUFFIX,543betticket.com
   - DOMAIN-SUFFIX,543casino.fun
   - DOMAIN-SUFFIX,543grandbetting.com
   - DOMAIN-SUFFIX,543mariobet.com
@@ -103465,6 +103483,7 @@ payload:
   - DOMAIN-SUFFIX,5578kk.com
   - DOMAIN-SUFFIX,5578n.com
   - DOMAIN-SUFFIX,5578qq.com
+  - DOMAIN-SUFFIX,5578w.com
   - DOMAIN-SUFFIX,5579n.com
   - DOMAIN-SUFFIX,5579v.com
   - DOMAIN-SUFFIX,557bet40.com
@@ -104023,6 +104042,7 @@ payload:
   - DOMAIN-SUFFIX,55vbmw.com
   - DOMAIN-SUFFIX,55vip.game
   - DOMAIN-SUFFIX,55vip777.com
+  - DOMAIN-SUFFIX,55vipaba.top
   - DOMAIN-SUFFIX,55vv.com
   - DOMAIN-SUFFIX,55vv03.com
   - DOMAIN-SUFFIX,55vv10.com
@@ -105623,6 +105643,7 @@ payload:
   - DOMAIN-SUFFIX,5944x.com
   - DOMAIN-SUFFIX,5945bet11.com
   - DOMAIN-SUFFIX,5945bet19.com
+  - DOMAIN-SUFFIX,5948888.com
   - DOMAIN-SUFFIX,594casino.quest
   - DOMAIN-SUFFIX,594mariobet.com
   - DOMAIN-SUFFIX,594oo.com
@@ -106855,6 +106876,7 @@ payload:
   - DOMAIN-SUFFIX,5xbet-9.vip
   - DOMAIN-SUFFIX,5xbet-pg.com
   - DOMAIN-SUFFIX,5xcasino.com
+  - DOMAIN-SUFFIX,5xcom06.com
   - DOMAIN-SUFFIX,5xpg77.com
   - DOMAIN-SUFFIX,5xpg99.com
   - DOMAIN-SUFFIX,5xspin.xyz
@@ -110206,6 +110228,7 @@ payload:
   - DOMAIN-SUFFIX,6673m.com
   - DOMAIN-SUFFIX,6674-casino.buzz
   - DOMAIN-SUFFIX,6674n.com
+  - DOMAIN-SUFFIX,667530.com
   - DOMAIN-SUFFIX,6676.bet
   - DOMAIN-SUFFIX,6676677.com
   - DOMAIN-SUFFIX,6676n.com
@@ -110409,6 +110432,7 @@ payload:
   - DOMAIN-SUFFIX,6686b.com
   - DOMAIN-SUFFIX,6686b1.com
   - DOMAIN-SUFFIX,6686b3.com
+  - DOMAIN-SUFFIX,6686b6.com
   - DOMAIN-SUFFIX,6686b8.com
   - DOMAIN-SUFFIX,6686bet.bio
   - DOMAIN-SUFFIX,6686bet.com
@@ -116115,6 +116139,9 @@ payload:
   - DOMAIN-SUFFIX,737185.com
   - DOMAIN-SUFFIX,73721.casino
   - DOMAIN-SUFFIX,73727.com
+  - DOMAIN-SUFFIX,7373001.xyz
+  - DOMAIN-SUFFIX,7373002.xyz
+  - DOMAIN-SUFFIX,7373004.xyz
   - DOMAIN-SUFFIX,73732277.com
   - DOMAIN-SUFFIX,737331.com
   - DOMAIN-SUFFIX,7373333111.cc
@@ -116660,6 +116687,7 @@ payload:
   - DOMAIN-SUFFIX,751bet97.com
   - DOMAIN-SUFFIX,751bet98.com
   - DOMAIN-SUFFIX,751bet99.com
+  - DOMAIN-SUFFIX,751grandbetting.com
   - DOMAIN-SUFFIX,751spinania.com
   - DOMAIN-SUFFIX,7521n.com
   - DOMAIN-SUFFIX,7522-casino.buzz
@@ -122920,11 +122948,8 @@ payload:
   - DOMAIN-SUFFIX,7dakdgb269.info
   - DOMAIN-SUFFIX,7dakdgb2693.info
   - DOMAIN-SUFFIX,7dakdgb2696.info
-  - DOMAIN-SUFFIX,7dakevo11.info
-  - DOMAIN-SUFFIX,7dakevo2.info
   - DOMAIN-SUFFIX,7dakevo32.info
   - DOMAIN-SUFFIX,7dakevo45.info
-  - DOMAIN-SUFFIX,7dakevo5.info
   - DOMAIN-SUFFIX,7dakevo67.info
   - DOMAIN-SUFFIX,7dakferi.xyz
   - DOMAIN-SUFFIX,7dakfufu.xyz
@@ -124481,6 +124506,7 @@ payload:
   - DOMAIN-SUFFIX,7k1843.casino
   - DOMAIN-SUFFIX,7k1853.casino
   - DOMAIN-SUFFIX,7k1863.casino
+  - DOMAIN-SUFFIX,7k187u.casino
   - DOMAIN-SUFFIX,7k1889.casino
   - DOMAIN-SUFFIX,7k1897.casino
   - DOMAIN-SUFFIX,7k1914.casino
@@ -127398,6 +127424,7 @@ payload:
   - DOMAIN-SUFFIX,82-bet.org
   - DOMAIN-SUFFIX,82-slotexity-5.com
   - DOMAIN-SUFFIX,82-win.com
+  - DOMAIN-SUFFIX,82-wins.com
   - DOMAIN-SUFFIX,8200aasda24bkcrf.com
   - DOMAIN-SUFFIX,8200bet01.com
   - DOMAIN-SUFFIX,8200bet21.com
@@ -129378,6 +129405,7 @@ payload:
   - DOMAIN-SUFFIX,866.app
   - DOMAIN-SUFFIX,866012.com
   - DOMAIN-SUFFIX,8660aa.com
+  - DOMAIN-SUFFIX,866235.com
   - DOMAIN-SUFFIX,866266.com
   - DOMAIN-SUFFIX,866271.com
   - DOMAIN-SUFFIX,8662n.com
@@ -135525,6 +135553,7 @@ payload:
   - DOMAIN-SUFFIX,8kbet.fun
   - DOMAIN-SUFFIX,8kbet.gifts
   - DOMAIN-SUFFIX,8kbet.org
+  - DOMAIN-SUFFIX,8kbet.shop
   - DOMAIN-SUFFIX,8kbet.store
   - DOMAIN-SUFFIX,8kbet.taxi
   - DOMAIN-SUFFIX,8kbet.top
@@ -142176,6 +142205,7 @@ payload:
   - DOMAIN-SUFFIX,97pkr.com
   - DOMAIN-SUFFIX,97pkr.org
   - DOMAIN-SUFFIX,97pkr2.com
+  - DOMAIN-SUFFIX,97r.casino
   - DOMAIN-SUFFIX,97rejekislots.com
   - DOMAIN-SUFFIX,97rtpslots.com
   - DOMAIN-SUFFIX,97rtpslots.net
@@ -143235,6 +143265,8 @@ payload:
   - DOMAIN-SUFFIX,9922.com
   - DOMAIN-SUFFIX,9922002.com
   - DOMAIN-SUFFIX,9922066.com
+  - DOMAIN-SUFFIX,9922377.com
+  - DOMAIN-SUFFIX,9922388.com
   - DOMAIN-SUFFIX,9922400.com
   - DOMAIN-SUFFIX,99224118.com
   - DOMAIN-SUFFIX,99225004.com
@@ -145084,6 +145116,7 @@ payload:
   - DOMAIN-SUFFIX,9okecuan.xyz
   - DOMAIN-SUFFIX,9okkbets.com
   - DOMAIN-SUFFIX,9only.win
+  - DOMAIN-SUFFIX,9ookxxf.love
   - DOMAIN-SUFFIX,9ooxkhdg27.com
   - DOMAIN-SUFFIX,9or.casino
   - DOMAIN-SUFFIX,9ory.casino
@@ -155716,7 +155749,6 @@ payload:
   - DOMAIN-SUFFIX,angkanet38.info
   - DOMAIN-SUFFIX,angkanet38.org
   - DOMAIN-SUFFIX,angkanet38.top
-  - DOMAIN-SUFFIX,angkanet4.com
   - DOMAIN-SUFFIX,angkanet4d.asia
   - DOMAIN-SUFFIX,angkanet4d.help
   - DOMAIN-SUFFIX,angkanet4d.link
@@ -157257,6 +157289,7 @@ payload:
   - DOMAIN-SUFFIX,apk1xbet.ru
   - DOMAIN-SUFFIX,apk1xbet.shop
   - DOMAIN-SUFFIX,apk1xbet.site
+  - DOMAIN-SUFFIX,apk1xbet100.com
   - DOMAIN-SUFFIX,apk1xbet2.site
   - DOMAIN-SUFFIX,apk1xbet3.site
   - DOMAIN-SUFFIX,apk2-bpjs777.app
@@ -158860,7 +158893,6 @@ payload:
   - DOMAIN-SUFFIX,arecasinosslotmachinesrigged.lol
   - DOMAIN-SUFFIX,areliveonlinecasinosrigged.lol
   - DOMAIN-SUFFIX,arena-bet.com
-  - DOMAIN-SUFFIX,arena-bet.online
   - DOMAIN-SUFFIX,arena-casino.click
   - DOMAIN-SUFFIX,arena-casino.co
   - DOMAIN-SUFFIX,arena-casino.com
@@ -159515,6 +159547,7 @@ payload:
   - DOMAIN-SUFFIX,arkada623.casino
   - DOMAIN-SUFFIX,arkada624.casino
   - DOMAIN-SUFFIX,arkada625.casino
+  - DOMAIN-SUFFIX,arkada626.casino
   - DOMAIN-SUFFIX,arkada651.casino
   - DOMAIN-SUFFIX,arkada6660.casino
   - DOMAIN-SUFFIX,arkada6680.casino
@@ -160912,6 +160945,7 @@ payload:
   - DOMAIN-SUFFIX,asoka88.cam
   - DOMAIN-SUFFIX,aspargos777.com
   - DOMAIN-SUFFIX,aspcasino.xyz
+  - DOMAIN-SUFFIX,aspectcasino.xyz
   - DOMAIN-SUFFIX,aspener.com
   - DOMAIN-SUFFIX,aspenwoodscasino.com
   - DOMAIN-SUFFIX,aspercasino.fr
@@ -160943,6 +160977,7 @@ payload:
   - DOMAIN-SUFFIX,assbet7.com
   - DOMAIN-SUFFIX,assbet8.com
   - DOMAIN-SUFFIX,asseenontvitems.com
+  - DOMAIN-SUFFIX,assemblycasino.xyz
   - DOMAIN-SUFFIX,assetbets.com
   - DOMAIN-SUFFIX,assetcdnverse-slot77.xyz
   - DOMAIN-SUFFIX,assetelizabeth.xyz
@@ -165598,6 +165633,7 @@ payload:
   - DOMAIN-SUFFIX,b-8-e-r.com
   - DOMAIN-SUFFIX,b-8-m-z.com
   - DOMAIN-SUFFIX,b-a-6-j.com
+  - DOMAIN-SUFFIX,b-a-b-t.com
   - DOMAIN-SUFFIX,b-a-c-h.com
   - DOMAIN-SUFFIX,b-a-s-h.com
   - DOMAIN-SUFFIX,b-and-b-finewines.com
@@ -167022,7 +167058,6 @@ payload:
   - DOMAIN-SUFFIX,bachmann-personalgewinnung.com
   - DOMAIN-SUFFIX,back-sevenbet.biz
   - DOMAIN-SUFFIX,back-terongbet.lol
-  - DOMAIN-SUFFIX,back-windows.com
   - DOMAIN-SUFFIX,backanddisc-tombolbet88.link
   - DOMAIN-SUFFIX,backcountrybarbq.com
   - DOMAIN-SUFFIX,backdoorquiltshoppe.com
@@ -167664,6 +167699,7 @@ payload:
   - DOMAIN-SUFFIX,bahiscasino599.com
   - DOMAIN-SUFFIX,bahiscasino600.com
   - DOMAIN-SUFFIX,bahiscasino622.com
+  - DOMAIN-SUFFIX,bahiscasino625.com
   - DOMAIN-SUFFIX,bahiscasino657.com
   - DOMAIN-SUFFIX,bahiscasino661.com
   - DOMAIN-SUFFIX,bahiscasino664.com
@@ -173530,6 +173566,7 @@ payload:
   - DOMAIN-SUFFIX,bdtwin1.com
   - DOMAIN-SUFFIX,bdtwin2.com
   - DOMAIN-SUFFIX,bdtwin4.com
+  - DOMAIN-SUFFIX,bdtwinwin.com
   - DOMAIN-SUFFIX,bdvaycasino.com
   - DOMAIN-SUFFIX,bdvegas.casino
   - DOMAIN-SUFFIX,bdvegas.poker
@@ -173561,7 +173598,6 @@ payload:
   - DOMAIN-SUFFIX,be-better-ksy.com
   - DOMAIN-SUFFIX,be-bettertg.com
   - DOMAIN-SUFFIX,be-blitzcasino.com
-  - DOMAIN-SUFFIX,be-bolder.com
   - DOMAIN-SUFFIX,be-casea-casino.com
   - DOMAIN-SUFFIX,be-casino.fyi
   - DOMAIN-SUFFIX,be-casino-live-pro.site
@@ -188561,6 +188597,7 @@ payload:
   - DOMAIN-SUFFIX,betixir-yenilink.lat
   - DOMAIN-SUFFIX,betixir-yeninesil-platform.lat
   - DOMAIN-SUFFIX,betixir340.com
+  - DOMAIN-SUFFIX,betixir369.com
   - DOMAIN-SUFFIX,betixirguncel.xyz
   - DOMAIN-SUFFIX,betiyopya-adres.com
   - DOMAIN-SUFFIX,betiyopya-adres.net
@@ -189442,8 +189479,11 @@ payload:
   - DOMAIN-SUFFIX,betmarino701.com
   - DOMAIN-SUFFIX,betmarino705.com
   - DOMAIN-SUFFIX,betmarino709.com
+  - DOMAIN-SUFFIX,betmarino711.com
   - DOMAIN-SUFFIX,betmarino712.com
   - DOMAIN-SUFFIX,betmarino713.com
+  - DOMAIN-SUFFIX,betmarino714.com
+  - DOMAIN-SUFFIX,betmarino715.com
   - DOMAIN-SUFFIX,betmarinocasino.net
   - DOMAIN-SUFFIX,betmarinocasino.org
   - DOMAIN-SUFFIX,betmarinotr-resmi.icu
@@ -190466,7 +190506,6 @@ payload:
   - DOMAIN-SUFFIX,betnis-cekgiris.cam
   - DOMAIN-SUFFIX,betnis-cfgiris.cam
   - DOMAIN-SUFFIX,betnis-cizgiris.cam
-  - DOMAIN-SUFFIX,betnis-demo.cam
   - DOMAIN-SUFFIX,betnis-diregiris.cam
   - DOMAIN-SUFFIX,betnis-elexgiris.cam
   - DOMAIN-SUFFIX,betnis-endergiris.cam
@@ -193860,6 +193899,7 @@ payload:
   - DOMAIN-SUFFIX,bets10-seriorjinal.com
   - DOMAIN-SUFFIX,bets10-sitesi-57.vip
   - DOMAIN-SUFFIX,bets10-songiris26.com
+  - DOMAIN-SUFFIX,bets10-songirisadres2026.com
   - DOMAIN-SUFFIX,bets10-sontrgiris26.com
   - DOMAIN-SUFFIX,bets10-svipgiris26.com
   - DOMAIN-SUFFIX,bets10-taka.com
@@ -194030,10 +194070,12 @@ payload:
   - DOMAIN-SUFFIX,bets10tvgiris.xyz
   - DOMAIN-SUFFIX,bets10twitter.net
   - DOMAIN-SUFFIX,bets10vipadresleri.com
+  - DOMAIN-SUFFIX,bets10vipgiris.com
   - DOMAIN-SUFFIX,bets10viptrgirisler.com
   - DOMAIN-SUFFIX,bets10x.casino
   - DOMAIN-SUFFIX,bets10xl.com
   - DOMAIN-SUFFIX,bets10yenigiris.one
+  - DOMAIN-SUFFIX,bets10yeniguncelturkiyegiris.com
   - DOMAIN-SUFFIX,bets10yorum.net
   - DOMAIN-SUFFIX,bets10zerkalo.com
   - DOMAIN-SUFFIX,bets11.app
@@ -194920,6 +194962,7 @@ payload:
   - DOMAIN-SUFFIX,betsatresmi-girisim.icu
   - DOMAIN-SUFFIX,betsatresmi1.vip
   - DOMAIN-SUFFIX,betsatresmigir.top
+  - DOMAIN-SUFFIX,betsatresmigir1.com
   - DOMAIN-SUFFIX,betsatresmigiris.vip
   - DOMAIN-SUFFIX,betsats-2026-ampgiris.icu
   - DOMAIN-SUFFIX,betsats2026-ampgiris.icu
@@ -200109,6 +200152,7 @@ payload:
   - DOMAIN-SUFFIX,betvakti-resmigrsn.icu
   - DOMAIN-SUFFIX,betvakti-sayfagiris.cam
   - DOMAIN-SUFFIX,betvakti-sigiris.cam
+  - DOMAIN-SUFFIX,betvakti245.com
   - DOMAIN-SUFFIX,betvaktii-girisyap.icu
   - DOMAIN-SUFFIX,betvalley-jp.com
   - DOMAIN-SUFFIX,betvam-de.com
@@ -200645,6 +200689,7 @@ payload:
   - DOMAIN-SUFFIX,betway88lm.com
   - DOMAIN-SUFFIX,betway88th.net
   - DOMAIN-SUFFIX,betway91.com
+  - DOMAIN-SUFFIX,betway94.com
   - DOMAIN-SUFFIX,betway955.com
   - DOMAIN-SUFFIX,betway97.com
   - DOMAIN-SUFFIX,betway98.com
@@ -201402,6 +201447,7 @@ payload:
   - DOMAIN-SUFFIX,betworld3.com
   - DOMAIN-SUFFIX,betworld4.com
   - DOMAIN-SUFFIX,betworld5.com
+  - DOMAIN-SUFFIX,betworld6.com
   - DOMAIN-SUFFIX,betworld7.com
   - DOMAIN-SUFFIX,betworld8.com
   - DOMAIN-SUFFIX,betworld99.com
@@ -202495,7 +202541,6 @@ payload:
   - DOMAIN-SUFFIX,biabet-2026girisr.icu
   - DOMAIN-SUFFIX,biabet-casino.icu
   - DOMAIN-SUFFIX,biabet-gunceladres.icu
-  - DOMAIN-SUFFIX,biabetdestek.com
   - DOMAIN-SUFFIX,biabetvipgir-2.online
   - DOMAIN-SUFFIX,biahosted.com
   - DOMAIN-SUFFIX,bialanh.com
@@ -202723,7 +202768,6 @@ payload:
   - DOMAIN-SUFFIX,big-luckycasino.org
   - DOMAIN-SUFFIX,big-megawintersales.info
   - DOMAIN-SUFFIX,big-pirate-casino.com
-  - DOMAIN-SUFFIX,big-slot188.com
   - DOMAIN-SUFFIX,big-slots.de
   - DOMAIN-SUFFIX,big-slots-online.online
   - DOMAIN-SUFFIX,big-slotz.com
@@ -205887,6 +205931,7 @@ payload:
   - DOMAIN-SUFFIX,bitstarzcasino-australia.org
   - DOMAIN-SUFFIX,bitstarzcasino-danmark.com
   - DOMAIN-SUFFIX,bitstarzcasino-de.com
+  - DOMAIN-SUFFIX,bitstarzcasino-de.de
   - DOMAIN-SUFFIX,bitstarzcasino-dk.dk
   - DOMAIN-SUFFIX,bitstarzcasino-fr.com
   - DOMAIN-SUFFIX,bitstarzcasino-go.top
@@ -209068,7 +209113,6 @@ payload:
   - DOMAIN-SUFFIX,bkslot-th.site
   - DOMAIN-SUFFIX,bkslot-thai.com
   - DOMAIN-SUFFIX,bkslot-v1.com
-  - DOMAIN-SUFFIX,bkslots.club
   - DOMAIN-SUFFIX,bkslots.com
   - DOMAIN-SUFFIX,bkslots.live
   - DOMAIN-SUFFIX,bkslots.pro
@@ -211704,6 +211748,7 @@ payload:
   - DOMAIN-SUFFIX,bohocasino-au.biz
   - DOMAIN-SUFFIX,bohocasino-au.net
   - DOMAIN-SUFFIX,bohocasino-au.online
+  - DOMAIN-SUFFIX,bohocasino-au.org
   - DOMAIN-SUFFIX,bohocasino-au.pro
   - DOMAIN-SUFFIX,bohocasino-au.win
   - DOMAIN-SUFFIX,bohocasino-aud.com
@@ -213404,6 +213449,7 @@ payload:
   - DOMAIN-SUFFIX,boo-casino.info
   - DOMAIN-SUFFIX,boo-casino.one
   - DOMAIN-SUFFIX,boo-casino.pl
+  - DOMAIN-SUFFIX,boo-casino.xyz
   - DOMAIN-SUFFIX,boo-casino-app-download.live
   - DOMAIN-SUFFIX,boo-casino-app-download-nz.life
   - DOMAIN-SUFFIX,boo-casino-app-newzealand.online
@@ -217964,11 +218010,6 @@ payload:
   - DOMAIN-SUFFIX,btccasinoradar.org
   - DOMAIN-SUFFIX,btccasinoranker.org
   - DOMAIN-SUFFIX,btccasinorating.org
-  - DOMAIN-SUFFIX,btccasinoreports.org
-  - DOMAIN-SUFFIX,btccasinoresearch.org
-  - DOMAIN-SUFFIX,btccasinos101.org
-  - DOMAIN-SUFFIX,btccasinoscanner.org
-  - DOMAIN-SUFFIX,btccasinoscorecard.org
   - DOMAIN-SUFFIX,btccasinoselector.org
   - DOMAIN-SUFFIX,btccasinospotter.org
   - DOMAIN-SUFFIX,btccasinosranked.org
@@ -219285,6 +219326,7 @@ payload:
   - DOMAIN-SUFFIX,bunda138.org
   - DOMAIN-SUFFIX,bunda4d1.xyz
   - DOMAIN-SUFFIX,bunda4damp.autos
+  - DOMAIN-SUFFIX,bunda4dpro.com
   - DOMAIN-SUFFIX,bundajt.xyz
   - DOMAIN-SUFFIX,bundapoker.app
   - DOMAIN-SUFFIX,bundapoker.bet
@@ -220614,6 +220656,7 @@ payload:
   - DOMAIN-SUFFIX,bycelebritycasino.com
   - DOMAIN-SUFFIX,byconticasinogiris.tech
   - DOMAIN-SUFFIX,byd24h-casino.com
+  - DOMAIN-SUFFIX,bydcasino12.com
   - DOMAIN-SUFFIX,bydpg.com
   - DOMAIN-SUFFIX,bydream.xyz
   - DOMAIN-SUFFIX,bydwin-th.site
@@ -220782,6 +220825,7 @@ payload:
   - DOMAIN-SUFFIX,c1683.net
   - DOMAIN-SUFFIX,c1686.casino
   - DOMAIN-SUFFIX,c1686.net
+  - DOMAIN-SUFFIX,c1687.co
   - DOMAIN-SUFFIX,c1689.net
   - DOMAIN-SUFFIX,c168a1.casino
   - DOMAIN-SUFFIX,c168bet.casino
@@ -222732,11 +222776,8 @@ payload:
   - DOMAIN-SUFFIX,canadacryptoslots.com
   - DOMAIN-SUFFIX,canadafreeslots.com
   - DOMAIN-SUFFIX,canadaonlinecasinoscompared.org
-  - DOMAIN-SUFFIX,canadaonlinecasinosranked.org
   - DOMAIN-SUFFIX,canadaonlinecasinosrated.org
   - DOMAIN-SUFFIX,canadaonlinecasinosreviewed.org
-  - DOMAIN-SUFFIX,canadaonlinecasinotracker.org
-  - DOMAIN-SUFFIX,canadaonlinecasinowatch.org
   - DOMAIN-SUFFIX,canadapinco-casino.net
   - DOMAIN-SUFFIX,canadaplus-win.website
   - DOMAIN-SUFFIX,canadarainbet.com
@@ -222801,8 +222842,6 @@ payload:
   - DOMAIN-SUFFIX,canadianmobilecasinos.com
   - DOMAIN-SUFFIX,canadianonline-casino.com
   - DOMAIN-SUFFIX,canadianonlinecasino.io
-  - DOMAIN-SUFFIX,canadianonlinecasinocompare.org
-  - DOMAIN-SUFFIX,canadianonlinecasinofilter.org
   - DOMAIN-SUFFIX,canadianonlinecasinogames.ca
   - DOMAIN-SUFFIX,canadianonlinecasinohub.club
   - DOMAIN-SUFFIX,canadianonlinecasinoindex.org
@@ -233874,6 +233913,7 @@ payload:
   - DOMAIN-SUFFIX,casino-leon-74l0n.lol
   - DOMAIN-SUFFIX,casino-leon-84je.biz
   - DOMAIN-SUFFIX,casino-leon-ah3hx.pro
+  - DOMAIN-SUFFIX,casino-leon-ajf00.top
   - DOMAIN-SUFFIX,casino-leon-b0txe.blog
   - DOMAIN-SUFFIX,casino-leon-bk-0d86.buzz
   - DOMAIN-SUFFIX,casino-leon-bk-2ags.buzz
@@ -233884,6 +233924,7 @@ payload:
   - DOMAIN-SUFFIX,casino-leon-bk-hbe7.buzz
   - DOMAIN-SUFFIX,casino-leon-bk-in9d.buzz
   - DOMAIN-SUFFIX,casino-leon-bk-wmsn.xyz
+  - DOMAIN-SUFFIX,casino-leon-bsmv3.top
   - DOMAIN-SUFFIX,casino-leon-fr.com
   - DOMAIN-SUFFIX,casino-leon-greece.art
   - DOMAIN-SUFFIX,casino-leon-greece.click
@@ -234029,6 +234070,7 @@ payload:
   - DOMAIN-SUFFIX,casino-live.live
   - DOMAIN-SUFFIX,casino-live.org
   - DOMAIN-SUFFIX,casino-live.se
+  - DOMAIN-SUFFIX,casino-live.xyz
   - DOMAIN-SUFFIX,casino-live-bet-it1.best
   - DOMAIN-SUFFIX,casino-live-elite-france.fun
   - DOMAIN-SUFFIX,casino-live-elite-go.best
@@ -237178,7 +237220,6 @@ payload:
   - DOMAIN-SUFFIX,casino-rating3.xyz
   - DOMAIN-SUFFIX,casino-ratings.ink
   - DOMAIN-SUFFIX,casino-razed.ch
-  - DOMAIN-SUFFIX,casino-razed-online.com
   - DOMAIN-SUFFIX,casino-rb-canada.online
   - DOMAIN-SUFFIX,casino-rb6.buzz
   - DOMAIN-SUFFIX,casino-rbv.buzz
@@ -252392,7 +252433,6 @@ payload:
   - DOMAIN-SUFFIX,casino68w.click
   - DOMAIN-SUFFIX,casino69.bet
   - DOMAIN-SUFFIX,casino69.casa
-  - DOMAIN-SUFFIX,casino69.click
   - DOMAIN-SUFFIX,casino69.fun
   - DOMAIN-SUFFIX,casino69.io
   - DOMAIN-SUFFIX,casino69.si
@@ -252607,7 +252647,6 @@ payload:
   - DOMAIN-SUFFIX,casino7-pjy.top
   - DOMAIN-SUFFIX,casino7-svs.top
   - DOMAIN-SUFFIX,casino7-tjw.top
-  - DOMAIN-SUFFIX,casino7-x.com
   - DOMAIN-SUFFIX,casino7-x.cyou
   - DOMAIN-SUFFIX,casino7-yhb.top
   - DOMAIN-SUFFIX,casino7-zfn.top
@@ -254345,7 +254384,6 @@ payload:
   - DOMAIN-SUFFIX,casino7k-official.xyz
   - DOMAIN-SUFFIX,casino7k-top.homes
   - DOMAIN-SUFFIX,casino7k-tops.beauty
-  - DOMAIN-SUFFIX,casino7k7o.buzz
   - DOMAIN-SUFFIX,casino7kbet.com
   - DOMAIN-SUFFIX,casino7kbn.buzz
   - DOMAIN-SUFFIX,casino7konline.biz
@@ -255703,7 +255741,6 @@ payload:
   - DOMAIN-SUFFIX,casino88788b.buzz
   - DOMAIN-SUFFIX,casino8879.sbs
   - DOMAIN-SUFFIX,casino887di.buzz
-  - DOMAIN-SUFFIX,casino887g9.team
   - DOMAIN-SUFFIX,casino888.app
   - DOMAIN-SUFFIX,casino888.bar
   - DOMAIN-SUFFIX,casino888.bet
@@ -257018,7 +257055,6 @@ payload:
   - DOMAIN-SUFFIX,casino96993.buzz
   - DOMAIN-SUFFIX,casino96997.buzz
   - DOMAIN-SUFFIX,casino96ace.com
-  - DOMAIN-SUFFIX,casino96cd.click
   - DOMAIN-SUFFIX,casino96yu.buzz
   - DOMAIN-SUFFIX,casino97.click
   - DOMAIN-SUFFIX,casino970.buzz
@@ -259583,6 +259619,7 @@ payload:
   - DOMAIN-SUFFIX,casinobonushound.ca
   - DOMAIN-SUFFIX,casinobonushub.site
   - DOMAIN-SUFFIX,casinobonushubro.com
+  - DOMAIN-SUFFIX,casinobonushungary.online
   - DOMAIN-SUFFIX,casinobonushunting.com
   - DOMAIN-SUFFIX,casinobonusi.me
   - DOMAIN-SUFFIX,casinobonusi.rs
@@ -261695,6 +261732,7 @@ payload:
   - DOMAIN-SUFFIX,casinoedc.buzz
   - DOMAIN-SUFFIX,casinoeddie.com
   - DOMAIN-SUFFIX,casinoedf.buzz
+  - DOMAIN-SUFFIX,casinoedge.de
   - DOMAIN-SUFFIX,casinoedge.online
   - DOMAIN-SUFFIX,casinoedgelab.com
   - DOMAIN-SUFFIX,casinoeditors.com
@@ -264550,6 +264588,7 @@ payload:
   - DOMAIN-SUFFIX,casinoinamp.top
   - DOMAIN-SUFFIX,casinoinb.sbs
   - DOMAIN-SUFFIX,casinoinbonus.ca
+  - DOMAIN-SUFFIX,casinoinc.com
   - DOMAIN-SUFFIX,casinoinca.gold
   - DOMAIN-SUFFIX,casinoincasino.pl
   - DOMAIN-SUFFIX,casinoincasino.se
@@ -265605,6 +265644,7 @@ payload:
   - DOMAIN-SUFFIX,casinokikibet-nl.com
   - DOMAIN-SUFFIX,casinokikibetnl.com
   - DOMAIN-SUFFIX,casinokikibetuk.com
+  - DOMAIN-SUFFIX,casinokim.net
   - DOMAIN-SUFFIX,casinokinbet.org
   - DOMAIN-SUFFIX,casinokinbet.us
   - DOMAIN-SUFFIX,casinokinbet-es.com
@@ -267111,7 +267151,6 @@ payload:
   - DOMAIN-SUFFIX,casinoly14.com
   - DOMAIN-SUFFIX,casinoly15.com
   - DOMAIN-SUFFIX,casinoly191382.com
-  - DOMAIN-SUFFIX,casinoly2.com
   - DOMAIN-SUFFIX,casinoly24gr.com
   - DOMAIN-SUFFIX,casinoly4.com
   - DOMAIN-SUFFIX,casinoly5.com
@@ -276350,7 +276389,6 @@ payload:
   - DOMAIN-SUFFIX,casinoslots.mobi
   - DOMAIN-SUFFIX,casinoslots.plus
   - DOMAIN-SUFFIX,casinoslots.pro
-  - DOMAIN-SUFFIX,casinoslots.ro
   - DOMAIN-SUFFIX,casinoslots.run
   - DOMAIN-SUFFIX,casinoslots.shop
   - DOMAIN-SUFFIX,casinoslots.store
@@ -287612,6 +287650,7 @@ payload:
   - DOMAIN-SUFFIX,catcasinoget111.top
   - DOMAIN-SUFFIX,catcasinohome.site
   - DOMAIN-SUFFIX,catcasinologin.shop
+  - DOMAIN-SUFFIX,catcasinolove.xyz
   - DOMAIN-SUFFIX,catcasinolux2.top
   - DOMAIN-SUFFIX,catcasinolux21.top
   - DOMAIN-SUFFIX,catcasinoluxury2.top
@@ -289442,7 +289481,6 @@ payload:
   - DOMAIN-SUFFIX,champion-casino-pza.buzz
   - DOMAIN-SUFFIX,champion-casino-pzt.buzz
   - DOMAIN-SUFFIX,champion-casino-pzu.buzz
-  - DOMAIN-SUFFIX,champion-casino-pzy.buzz
   - DOMAIN-SUFFIX,champion-casino-rfo.top
   - DOMAIN-SUFFIX,champion-casino-rfwl89.best
   - DOMAIN-SUFFIX,champion-casino-rmn.top
@@ -293081,6 +293119,7 @@ payload:
   - DOMAIN-SUFFIX,cmgph.net
   - DOMAIN-SUFFIX,cmgph.xyz
   - DOMAIN-SUFFIX,cmh6kp.com
+  - DOMAIN-SUFFIX,cmibetcasino.pro
   - DOMAIN-SUFFIX,cmiplay.store
   - DOMAIN-SUFFIX,cmirtp.xyz
   - DOMAIN-SUFFIX,cmm8.casino
@@ -293386,7 +293425,6 @@ payload:
   - DOMAIN-SUFFIX,cobracasino-ca.com
   - DOMAIN-SUFFIX,cobracasino-ca.online
   - DOMAIN-SUFFIX,cobracasino-ch.ch
-  - DOMAIN-SUFFIX,cobracasino-de.de
   - DOMAIN-SUFFIX,cobracasino-de.net
   - DOMAIN-SUFFIX,cobracasino-it.com
   - DOMAIN-SUFFIX,cobracasino-italy.com
@@ -296612,7 +296650,6 @@ payload:
   - DOMAIN-SUFFIX,cratosroyalbet-slot.com
   - DOMAIN-SUFFIX,cratosroyalbet-son-girislerimiz.icu
   - DOMAIN-SUFFIX,cratosroyalbet-sonorjgir.icu
-  - DOMAIN-SUFFIX,cratosroyalbet-tek.com
   - DOMAIN-SUFFIX,cratosroyalbet-tekgir.icu
   - DOMAIN-SUFFIX,cratosroyalbet-tixgiris.cam
   - DOMAIN-SUFFIX,cratosroyalbet-turkiye-girislerimiz.icu
@@ -298360,7 +298397,6 @@ payload:
   - DOMAIN-SUFFIX,crusado-casino-at.com
   - DOMAIN-SUFFIX,crusado-casino-at.net
   - DOMAIN-SUFFIX,crusado-casino-ca.com
-  - DOMAIN-SUFFIX,crusado-casino-canada.com
   - DOMAIN-SUFFIX,crusado-casino-ch.net
   - DOMAIN-SUFFIX,crusado-casino-cz.com
   - DOMAIN-SUFFIX,crusado-casino-de.com
@@ -301556,6 +301592,7 @@ payload:
   - DOMAIN-SUFFIX,daddycasino0rh.top
   - DOMAIN-SUFFIX,daddycasino1.com
   - DOMAIN-SUFFIX,daddycasino1.top
+  - DOMAIN-SUFFIX,daddycasino100fs.com
   - DOMAIN-SUFFIX,daddycasino105.com
   - DOMAIN-SUFFIX,daddycasino107.com
   - DOMAIN-SUFFIX,daddycasino111.com
@@ -303052,6 +303089,7 @@ payload:
   - DOMAIN-SUFFIX,datcuoc247.com
   - DOMAIN-SUFFIX,datdrop.com
   - DOMAIN-SUFFIX,datdut.com
+  - DOMAIN-SUFFIX,datecasino.xyz
   - DOMAIN-SUFFIX,datelocalz.com
   - DOMAIN-SUFFIX,datenschutz-betrieb.live
   - DOMAIN-SUFFIX,dateseiten.xyz
@@ -305173,7 +305211,6 @@ payload:
   - DOMAIN-SUFFIX,dedebet.ink
   - DOMAIN-SUFFIX,dedebet.lol
   - DOMAIN-SUFFIX,dedebet.onl
-  - DOMAIN-SUFFIX,dedebet.online
   - DOMAIN-SUFFIX,dedebet.run
   - DOMAIN-SUFFIX,dedebet.sbs
   - DOMAIN-SUFFIX,dedebet.se
@@ -305344,7 +305381,6 @@ payload:
   - DOMAIN-SUFFIX,dedebet307.com
   - DOMAIN-SUFFIX,dedebet309.com
   - DOMAIN-SUFFIX,dedebet311.com
-  - DOMAIN-SUFFIX,dedebet320.com
   - DOMAIN-SUFFIX,dedebet321.cam
   - DOMAIN-SUFFIX,dedebet321.com
   - DOMAIN-SUFFIX,dedebet322.cam
@@ -306248,7 +306284,6 @@ payload:
   - DOMAIN-SUFFIX,department-of-winning.com
   - DOMAIN-SUFFIX,department-of-winning.net
   - DOMAIN-SUFFIX,department-of-winning.org
-  - DOMAIN-SUFFIX,departures-arrivals.com
   - DOMAIN-SUFFIX,depaulrent.com
   - DOMAIN-SUFFIX,depe4dbet.com
   - DOMAIN-SUFFIX,depe4dslot.com
@@ -307176,6 +307211,7 @@ payload:
   - DOMAIN-SUFFIX,dewapoker188.net
   - DOMAIN-SUFFIX,dewapoker3.com
   - DOMAIN-SUFFIX,dewapoker303.live
+  - DOMAIN-SUFFIX,dewapoker333.com
   - DOMAIN-SUFFIX,dewapoker4d.com
   - DOMAIN-SUFFIX,dewapoker5.com
   - DOMAIN-SUFFIX,dewapoker6.com
@@ -307394,8 +307430,6 @@ payload:
   - DOMAIN-SUFFIX,dewi11.poker
   - DOMAIN-SUFFIX,dewi11-casino.com
   - DOMAIN-SUFFIX,dewi11-homebet88.net
-  - DOMAIN-SUFFIX,dewi11-slot.lol
-  - DOMAIN-SUFFIX,dewi11-slot.xyz
   - DOMAIN-SUFFIX,dewi11-slot-gacor.lol
   - DOMAIN-SUFFIX,dewi11-slotasia.com
   - DOMAIN-SUFFIX,dewi11-slots.com
@@ -309919,7 +309953,6 @@ payload:
   - DOMAIN-SUFFIX,djackscasino.se
   - DOMAIN-SUFFIX,djangoreinhardt-swing.com
   - DOMAIN-SUFFIX,djarum4d-win.com
-  - DOMAIN-SUFFIX,djarum4d711.site
   - DOMAIN-SUFFIX,djarum4d711kencang.com
   - DOMAIN-SUFFIX,djarum88ac.xyz
   - DOMAIN-SUFFIX,djarumbet.biz
@@ -311111,6 +311144,7 @@ payload:
   - DOMAIN-SUFFIX,donazar-casino.com
   - DOMAIN-SUFFIX,donazarcasino.com
   - DOMAIN-SUFFIX,donbaleh.com
+  - DOMAIN-SUFFIX,donbestcorp.com
   - DOMAIN-SUFFIX,donbet.app
   - DOMAIN-SUFFIX,donbet.co
   - DOMAIN-SUFFIX,donbet.com
@@ -313732,8 +313766,6 @@ payload:
   - DOMAIN-SUFFIX,dripcasino236.com
   - DOMAIN-SUFFIX,dripcasino237.com
   - DOMAIN-SUFFIX,dripcasino241.com
-  - DOMAIN-SUFFIX,dripcasino245.com
-  - DOMAIN-SUFFIX,dripcasino246.com
   - DOMAIN-SUFFIX,dripcasino251.com
   - DOMAIN-SUFFIX,dripcasino253.com
   - DOMAIN-SUFFIX,dripcasino254.com
@@ -313870,6 +313902,7 @@ payload:
   - DOMAIN-SUFFIX,dromenbetekenis.co
   - DOMAIN-SUFFIX,dromjobbet.se
   - DOMAIN-SUFFIX,dronebets.xyz
+  - DOMAIN-SUFFIX,dronepoker.xyz
   - DOMAIN-SUFFIX,droner.cloud
   - DOMAIN-SUFFIX,drop.skin
   - DOMAIN-SUFFIX,drop-bet.casino
@@ -325331,6 +325364,7 @@ payload:
   - DOMAIN-SUFFIX,f1casino10.club
   - DOMAIN-SUFFIX,f1casino12.club
   - DOMAIN-SUFFIX,f1casino13.club
+  - DOMAIN-SUFFIX,f1casino14.club
   - DOMAIN-SUFFIX,f1casino6.club
   - DOMAIN-SUFFIX,f1casinobonusbezdepozytu.com
   - DOMAIN-SUFFIX,f1casinocz.cz
@@ -325371,7 +325405,6 @@ payload:
   - DOMAIN-SUFFIX,f1w-62.com
   - DOMAIN-SUFFIX,f1w-7416.com
   - DOMAIN-SUFFIX,f1w-833044.com
-  - DOMAIN-SUFFIX,f1xbet.icu
   - DOMAIN-SUFFIX,f1xbet.ru
   - DOMAIN-SUFFIX,f1z.casino
   - DOMAIN-SUFFIX,f1zm.casino
@@ -331966,7 +331999,6 @@ payload:
   - DOMAIN-SUFFIX,flappycasino-at.net
   - DOMAIN-SUFFIX,flappycasino-br.com
   - DOMAIN-SUFFIX,flappycasino-de.net
-  - DOMAIN-SUFFIX,flappycasino-denmark.com
   - DOMAIN-SUFFIX,flappycasino-hungary.com
   - DOMAIN-SUFFIX,flappycasino-italia.com
   - DOMAIN-SUFFIX,flappycasino-magyar.com
@@ -332547,6 +332579,7 @@ payload:
   - DOMAIN-SUFFIX,fo-ra-bet-in.shop
   - DOMAIN-SUFFIX,fo4sk.casino
   - DOMAIN-SUFFIX,fo6.casino
+  - DOMAIN-SUFFIX,fo88.rugby
   - DOMAIN-SUFFIX,fo88-baji.casino
   - DOMAIN-SUFFIX,fo88casino.xyz
   - DOMAIN-SUFFIX,fo99.casino
@@ -335833,6 +335866,7 @@ payload:
   - DOMAIN-SUFFIX,friday-roll-casino.net
   - DOMAIN-SUFFIX,friday-roll-casino.sk
   - DOMAIN-SUFFIX,friday-roll-casinoo.com
+  - DOMAIN-SUFFIX,friday-roll-gewinn.com
   - DOMAIN-SUFFIX,friday-rollcasino.ch
   - DOMAIN-SUFFIX,friday-rollcasino.com
   - DOMAIN-SUFFIX,friday-rollcasino.net
@@ -337209,6 +337243,7 @@ payload:
   - DOMAIN-SUFFIX,fun1972.com
   - DOMAIN-SUFFIX,fun1973.com
   - DOMAIN-SUFFIX,fun1988.com
+  - DOMAIN-SUFFIX,fun199.bet
   - DOMAIN-SUFFIX,fun1999.com
   - DOMAIN-SUFFIX,fun1999.live
   - DOMAIN-SUFFIX,fun199casino.com
@@ -338491,6 +338526,7 @@ payload:
   - DOMAIN-SUFFIX,fxcasino.ru
   - DOMAIN-SUFFIX,fxclub.org
   - DOMAIN-SUFFIX,fxcxsm92gxw1bet70-tm.cyou
+  - DOMAIN-SUFFIX,fxfbs-idn.com
   - DOMAIN-SUFFIX,fxff3x.xyz
   - DOMAIN-SUFFIX,fxforum.club
   - DOMAIN-SUFFIX,fxfx.casino
@@ -342439,6 +342475,7 @@ payload:
   - DOMAIN-SUFFIX,gaptoto.shop
   - DOMAIN-SUFFIX,gapuraslots.com
   - DOMAIN-SUFFIX,garage-casino.com
+  - DOMAIN-SUFFIX,garagecasino.xyz
   - DOMAIN-SUFFIX,garagedoorrepair-windsor-ct.com
   - DOMAIN-SUFFIX,garagedoorrepair-winthrop-ma.com
   - DOMAIN-SUFFIX,garagedoorrepairbaldwinpark-ca.com
@@ -342953,6 +342990,7 @@ payload:
   - DOMAIN-SUFFIX,gatranslations.com
   - DOMAIN-SUFFIX,gatsbysjazzagecasinoco.com
   - DOMAIN-SUFFIX,gau.casino
+  - DOMAIN-SUFFIX,gaugecasino.xyz
   - DOMAIN-SUFFIX,gauqu9k0.net
   - DOMAIN-SUFFIX,gauravsaini.me
   - DOMAIN-SUFFIX,gauss-wintergarten.de
@@ -347852,6 +347890,7 @@ payload:
   - DOMAIN-SUFFIX,gizbo-casino-action1.top
   - DOMAIN-SUFFIX,gizbo-casino-art2.top
   - DOMAIN-SUFFIX,gizbo-casino-babu1.top
+  - DOMAIN-SUFFIX,gizbo-casino-babu2.top
   - DOMAIN-SUFFIX,gizbo-casino-bal12.top
   - DOMAIN-SUFFIX,gizbo-casino-bal14.top
   - DOMAIN-SUFFIX,gizbo-casino-bal16.top
@@ -347878,6 +347917,7 @@ payload:
   - DOMAIN-SUFFIX,gizbo-casino-games2.top
   - DOMAIN-SUFFIX,gizbo-casino-gewinn.com
   - DOMAIN-SUFFIX,gizbo-casino-gizbo.top
+  - DOMAIN-SUFFIX,gizbo-casino-gruz2.top
   - DOMAIN-SUFFIX,gizbo-casino-happy1.top
   - DOMAIN-SUFFIX,gizbo-casino-hoo11.top
   - DOMAIN-SUFFIX,gizbo-casino-hoo12.top
@@ -348586,6 +348626,7 @@ payload:
   - DOMAIN-SUFFIX,global-bet-lol.com
   - DOMAIN-SUFFIX,global-bets.com
   - DOMAIN-SUFFIX,global-biwinsports.com
+  - DOMAIN-SUFFIX,global-casino.biz
   - DOMAIN-SUFFIX,global-casino.net
   - DOMAIN-SUFFIX,global-casino-gaming.com
   - DOMAIN-SUFFIX,global-casinox-269.ru
@@ -351785,7 +351826,6 @@ payload:
   - DOMAIN-SUFFIX,goldenbull-casino.com
   - DOMAIN-SUFFIX,goldenbull-casino.one
   - DOMAIN-SUFFIX,goldenbull-casino-se.com
-  - DOMAIN-SUFFIX,goldenbull-online-casino.com
   - DOMAIN-SUFFIX,goldenbullcasino.ca
   - DOMAIN-SUFFIX,goldenbullcasinos.com
   - DOMAIN-SUFFIX,goldenbullcasinos.se
@@ -357207,7 +357247,6 @@ payload:
   - DOMAIN-SUFFIX,greatnortherncasino.net
   - DOMAIN-SUFFIX,greatnorthprecision.com
   - DOMAIN-SUFFIX,greatoffshorecasinos.com
-  - DOMAIN-SUFFIX,greatonlinecasinocanada.com
   - DOMAIN-SUFFIX,greatonlinecasinos.lol
   - DOMAIN-SUFFIX,greatplainsservices.com
   - DOMAIN-SUFFIX,greatrhinomegaways.org
@@ -358201,6 +358240,7 @@ payload:
   - DOMAIN-SUFFIX,gta777war.org
   - DOMAIN-SUFFIX,gta777xlx.com
   - DOMAIN-SUFFIX,gta77slots.com
+  - DOMAIN-SUFFIX,gta78.biz
   - DOMAIN-SUFFIX,gtabetcasino.com
   - DOMAIN-SUFFIX,gtacasino.bet
   - DOMAIN-SUFFIX,gtacasino.club
@@ -359618,6 +359658,7 @@ payload:
   - DOMAIN-SUFFIX,h3810.com
   - DOMAIN-SUFFIX,h38888.com
   - DOMAIN-SUFFIX,h389b.com
+  - DOMAIN-SUFFIX,h38tyc.com
   - DOMAIN-SUFFIX,h3bet.casino
   - DOMAIN-SUFFIX,h3bet.com
   - DOMAIN-SUFFIX,h3bet.net
@@ -359645,6 +359686,7 @@ payload:
   - DOMAIN-SUFFIX,h456tyc.com
   - DOMAIN-SUFFIX,h45tyc.com
   - DOMAIN-SUFFIX,h466.vip
+  - DOMAIN-SUFFIX,h46tyc.com
   - DOMAIN-SUFFIX,h470tyc.com
   - DOMAIN-SUFFIX,h4a.casino
   - DOMAIN-SUFFIX,h4j.casino
@@ -361927,6 +361969,7 @@ payload:
   - DOMAIN-SUFFIX,hdbongda.com
   - DOMAIN-SUFFIX,hdcaoav.net
   - DOMAIN-SUFFIX,hdgbh1.com
+  - DOMAIN-SUFFIX,hdgbh8.com
   - DOMAIN-SUFFIX,hdjh980.com
   - DOMAIN-SUFFIX,hdmaal.poker
   - DOMAIN-SUFFIX,hdmzp.top
@@ -362781,7 +362824,6 @@ payload:
   - DOMAIN-SUFFIX,hematpastiuntung.com
   - DOMAIN-SUFFIX,hematqq2.com
   - DOMAIN-SUFFIX,hemengirisjojobet2026.icu
-  - DOMAIN-SUFFIX,hemengirismatbet2026.com
   - DOMAIN-SUFFIX,hemilton-win.app
   - DOMAIN-SUFFIX,hemmajobbet.se
   - DOMAIN-SUFFIX,hemoorganicltd.com
@@ -364248,6 +364290,7 @@ payload:
   - DOMAIN-SUFFIX,hi88992.com
   - DOMAIN-SUFFIX,hi88993.com
   - DOMAIN-SUFFIX,hi88999.casino
+  - DOMAIN-SUFFIX,hi88abj.com
   - DOMAIN-SUFFIX,hi88ads1.com
   - DOMAIN-SUFFIX,hi88app77.com
   - DOMAIN-SUFFIX,hi88appcasino.com
@@ -364977,7 +365020,6 @@ payload:
   - DOMAIN-SUFFIX,hilton-bet-giris.top
   - DOMAIN-SUFFIX,hiltonbet.com
   - DOMAIN-SUFFIX,hiltonbet-2026-adresi.top
-  - DOMAIN-SUFFIX,hiltonbet-2026-girisler.icu
   - DOMAIN-SUFFIX,hiltonbet-2026adresleri.cam
   - DOMAIN-SUFFIX,hiltonbet-2026erisimadresi.cam
   - DOMAIN-SUFFIX,hiltonbet-2026girisdresimiz.cam
@@ -365178,7 +365220,6 @@ payload:
   - DOMAIN-SUFFIX,hipismo-bet.blog
   - DOMAIN-SUFFIX,hipodromcasino61.com
   - DOMAIN-SUFFIX,hippdrmcasino.top
-  - DOMAIN-SUFFIX,hippiesinthecity.com
   - DOMAIN-SUFFIX,hippobingo.com
   - DOMAIN-SUFFIX,hippodrome-casino.online
   - DOMAIN-SUFFIX,hippodrome-casino.site
@@ -365288,6 +365329,7 @@ payload:
   - DOMAIN-SUFFIX,hitam138.online
   - DOMAIN-SUFFIX,hitam138.pro
   - DOMAIN-SUFFIX,hitam138ohio.com
+  - DOMAIN-SUFFIX,hitam8.com
   - DOMAIN-SUFFIX,hitambet.net
   - DOMAIN-SUFFIX,hitambet.shop
   - DOMAIN-SUFFIX,hitamscattercasino.store
@@ -368052,7 +368094,6 @@ payload:
   - DOMAIN-SUFFIX,hongwin.net
   - DOMAIN-SUFFIX,hongxin.me
   - DOMAIN-SUFFIX,hongxingtech.com
-  - DOMAIN-SUFFIX,hongxinlong.cn
   - DOMAIN-SUFFIX,hongy518.com
   - DOMAIN-SUFFIX,hongyun6.com
   - DOMAIN-SUFFIX,hongyun666.com
@@ -370186,6 +370227,8 @@ payload:
   - DOMAIN-SUFFIX,huvin.casino
   - DOMAIN-SUFFIX,huvinbet.casino
   - DOMAIN-SUFFIX,huvip.casino
+  - DOMAIN-SUFFIX,huvip.food
+  - DOMAIN-SUFFIX,huvip.surf
   - DOMAIN-SUFFIX,huvip8.com
   - DOMAIN-SUFFIX,huwin.casino
   - DOMAIN-SUFFIX,huwincc.com
@@ -375786,6 +375829,7 @@ payload:
   - DOMAIN-SUFFIX,imajbet1572.com
   - DOMAIN-SUFFIX,imajbet1573.com
   - DOMAIN-SUFFIX,imajbet1574.com
+  - DOMAIN-SUFFIX,imajbet1575.com
   - DOMAIN-SUFFIX,imajbet1576.com
   - DOMAIN-SUFFIX,imajbet1578.com
   - DOMAIN-SUFFIX,imajbet1580.com
@@ -375847,7 +375891,6 @@ payload:
   - DOMAIN-SUFFIX,imajbet2026.top
   - DOMAIN-SUFFIX,imajbet2026-adresegirisi.icu
   - DOMAIN-SUFFIX,imajbet2026-gunceladresi.icu
-  - DOMAIN-SUFFIX,imajbet2026-guncelgirisadresi.icu
   - DOMAIN-SUFFIX,imajbet2026giris.icu
   - DOMAIN-SUFFIX,imajbet2026guncel.icu
   - DOMAIN-SUFFIX,imajbet2026guncel.sbs
@@ -379698,6 +379741,7 @@ payload:
   - DOMAIN-SUFFIX,intan188.net
   - DOMAIN-SUFFIX,intan69.xyz
   - DOMAIN-SUFFIX,intan69win.xyz
+  - DOMAIN-SUFFIX,intan777.top
   - DOMAIN-SUFFIX,intan77maxwin.xyz
   - DOMAIN-SUFFIX,intantogel.org
   - DOMAIN-SUFFIX,intbet.com
@@ -380252,7 +380296,6 @@ payload:
   - DOMAIN-SUFFIX,io-api-gateway-gateway-cdn-beta.cloud
   - DOMAIN-SUFFIX,io-beta-api-gateway-cdn-online.cloud
   - DOMAIN-SUFFIX,io-ongwin.lat
-  - DOMAIN-SUFFIX,io-prod-beta-edge-change.cloud
   - DOMAIN-SUFFIX,io2.casino
   - DOMAIN-SUFFIX,io6t5f7u.com
   - DOMAIN-SUFFIX,iobet.org
@@ -382885,6 +382928,7 @@ payload:
   - DOMAIN-SUFFIX,izlemac226.sbs
   - DOMAIN-SUFFIX,izlemac229.sbs
   - DOMAIN-SUFFIX,izlemac239.sbs
+  - DOMAIN-SUFFIX,izlemac2425.sbs
   - DOMAIN-SUFFIX,izlemac249.sbs
   - DOMAIN-SUFFIX,izlemac259.sbs
   - DOMAIN-SUFFIX,izlemac269.sbs
@@ -384936,7 +384980,6 @@ payload:
   - DOMAIN-SUFFIX,jagoledak-sena.com
   - DOMAIN-SUFFIX,jagoledak-seo.org
   - DOMAIN-SUFFIX,jagoledak-slot.club
-  - DOMAIN-SUFFIX,jagoledak-slot.com
   - DOMAIN-SUFFIX,jagoledak-slot.icu
   - DOMAIN-SUFFIX,jagoledak-slot.lat
   - DOMAIN-SUFFIX,jagoledak-slot.org
@@ -393450,7 +393493,6 @@ payload:
   - DOMAIN-SUFFIX,jojobet-giris-tr.vip
   - DOMAIN-SUFFIX,jojobet-giris-tr-gir.icu
   - DOMAIN-SUFFIX,jojobet-giris-turkey.icu
-  - DOMAIN-SUFFIX,jojobet-giris-turkiye.icu
   - DOMAIN-SUFFIX,jojobet-giris-turkiye2.com
   - DOMAIN-SUFFIX,jojobet-giris-turkiye3.com
   - DOMAIN-SUFFIX,jojobet-giris-vip.icu
@@ -393694,10 +393736,8 @@ payload:
   - DOMAIN-SUFFIX,jojobet-guncel-app.icu
   - DOMAIN-SUFFIX,jojobet-guncel-baglanti.icu
   - DOMAIN-SUFFIX,jojobet-guncel-bonus.icu
-  - DOMAIN-SUFFIX,jojobet-guncel-bonus.vip
   - DOMAIN-SUFFIX,jojobet-guncel-bonuslar.com
   - DOMAIN-SUFFIX,jojobet-guncel-bonuslu-giris2026.icu
-  - DOMAIN-SUFFIX,jojobet-guncel-casino.com
   - DOMAIN-SUFFIX,jojobet-guncel-casino.icu
   - DOMAIN-SUFFIX,jojobet-guncel-erisim.com
   - DOMAIN-SUFFIX,jojobet-guncel-erisim.icu
@@ -393833,7 +393873,6 @@ payload:
   - DOMAIN-SUFFIX,jojobet-guncelresmigiris.icu
   - DOMAIN-SUFFIX,jojobet-guncelsayfa.com
   - DOMAIN-SUFFIX,jojobet-guncelsayfa.icu
-  - DOMAIN-SUFFIX,jojobet-guncelsayfadres.icu
   - DOMAIN-SUFFIX,jojobet-guncelsayfadres2026.icu
   - DOMAIN-SUFFIX,jojobet-guncelsayfagiris.icu
   - DOMAIN-SUFFIX,jojobet-guncelsayfanlik.icu
@@ -394904,11 +394943,9 @@ payload:
   - DOMAIN-SUFFIX,jojobet-yenii2026.icu
   - DOMAIN-SUFFIX,jojobet-yenikayit.icu
   - DOMAIN-SUFFIX,jojobet-yenilendi.icu
-  - DOMAIN-SUFFIX,jojobet-yenilenengiris.com
   - DOMAIN-SUFFIX,jojobet-yenilenmis2026.shop
   - DOMAIN-SUFFIX,jojobet-yenilik-seo.icu
   - DOMAIN-SUFFIX,jojobet-yenilink.cam
-  - DOMAIN-SUFFIX,jojobet-yenioyunlar.com
   - DOMAIN-SUFFIX,jojobet-yeniresmigiris.icu
   - DOMAIN-SUFFIX,jojobet-yenisayfa2026.icu
   - DOMAIN-SUFFIX,jojobet-yeniseri.icu
@@ -396051,7 +396088,6 @@ payload:
   - DOMAIN-SUFFIX,jojobet1163.top
   - DOMAIN-SUFFIX,jojobet11647.com
   - DOMAIN-SUFFIX,jojobet11657.com
-  - DOMAIN-SUFFIX,jojobet11684.com
   - DOMAIN-SUFFIX,jojobet11700.com
   - DOMAIN-SUFFIX,jojobet11744.com
   - DOMAIN-SUFFIX,jojobet1177.co
@@ -396091,7 +396127,6 @@ payload:
   - DOMAIN-SUFFIX,jojobet12134.com
   - DOMAIN-SUFFIX,jojobet12136.com
   - DOMAIN-SUFFIX,jojobet12169.com
-  - DOMAIN-SUFFIX,jojobet12176.com
   - DOMAIN-SUFFIX,jojobet12179.com
   - DOMAIN-SUFFIX,jojobet12184.com
   - DOMAIN-SUFFIX,jojobet12185.com
@@ -396155,7 +396190,6 @@ payload:
   - DOMAIN-SUFFIX,jojobet15859.com
   - DOMAIN-SUFFIX,jojobet16.cam
   - DOMAIN-SUFFIX,jojobet16.com
-  - DOMAIN-SUFFIX,jojobet16086.com
   - DOMAIN-SUFFIX,jojobet1670.co
   - DOMAIN-SUFFIX,jojobet16714.com
   - DOMAIN-SUFFIX,jojobet16720.com
@@ -398397,7 +398431,6 @@ payload:
   - DOMAIN-SUFFIX,jojobetbonuslari.com
   - DOMAIN-SUFFIX,jojobetbonuslugir.top
   - DOMAIN-SUFFIX,jojobetbonusu.icu
-  - DOMAIN-SUFFIX,jojobetbonusunual.vip
   - DOMAIN-SUFFIX,jojobetbr.com
   - DOMAIN-SUFFIX,jojobetbul.cfd
   - DOMAIN-SUFFIX,jojobetbul-giris.icu
@@ -398747,6 +398780,7 @@ payload:
   - DOMAIN-SUFFIX,jojobetgiristr.cfd
   - DOMAIN-SUFFIX,jojobetgiristr.icu
   - DOMAIN-SUFFIX,jojobetgiristr.ltd
+  - DOMAIN-SUFFIX,jojobetgiristr.net
   - DOMAIN-SUFFIX,jojobetgiristr.sbs
   - DOMAIN-SUFFIX,jojobetgiristr616.icu
   - DOMAIN-SUFFIX,jojobetgiristrburasi.cam
@@ -407025,6 +407059,7 @@ payload:
   - DOMAIN-SUFFIX,k70016.cc
   - DOMAIN-SUFFIX,k70017.cc
   - DOMAIN-SUFFIX,k70019.cc
+  - DOMAIN-SUFFIX,k70032.cc
   - DOMAIN-SUFFIX,k70093.cc
   - DOMAIN-SUFFIX,k70098.cc
   - DOMAIN-SUFFIX,k711bingo.com
@@ -407041,6 +407076,7 @@ payload:
   - DOMAIN-SUFFIX,k7500098.cc
   - DOMAIN-SUFFIX,k7500099.cc
   - DOMAIN-SUFFIX,k7500101.cc
+  - DOMAIN-SUFFIX,k7500119.cc
   - DOMAIN-SUFFIX,k7546.vip
   - DOMAIN-SUFFIX,k7592.com
   - DOMAIN-SUFFIX,k75958.cc
@@ -410032,6 +410068,7 @@ payload:
   - DOMAIN-SUFFIX,katana899.cloud
   - DOMAIN-SUFFIX,katanaspin.click
   - DOMAIN-SUFFIX,katanaspin.com
+  - DOMAIN-SUFFIX,katanaspin.live
   - DOMAIN-SUFFIX,katanaspin.website
   - DOMAIN-SUFFIX,katanaspin-casino.online
   - DOMAIN-SUFFIX,katanaspin-casino.vip
@@ -413183,6 +413220,7 @@ payload:
   - DOMAIN-SUFFIX,kincir888.net
   - DOMAIN-SUFFIX,kincir888.org
   - DOMAIN-SUFFIX,kind-beta-link.com
+  - DOMAIN-SUFFIX,kindcasino.xyz
   - DOMAIN-SUFFIX,kinder-jugendschauspiel-winsen.hamburg
   - DOMAIN-SUFFIX,kinder-notbetreuung.de
   - DOMAIN-SUFFIX,kinder-safer-better.com
@@ -416630,7 +416668,6 @@ payload:
   - DOMAIN-SUFFIX,kolaybet.com
   - DOMAIN-SUFFIX,kolaybet-2025tr.com
   - DOMAIN-SUFFIX,kolaybet-2026.cam
-  - DOMAIN-SUFFIX,kolaybet-2026.top
   - DOMAIN-SUFFIX,kolaybet-aktif.vip
   - DOMAIN-SUFFIX,kolaybet-aktif.website
   - DOMAIN-SUFFIX,kolaybet-aktifbonus.icu
@@ -423728,6 +423765,7 @@ payload:
   - DOMAIN-SUFFIX,learnbets.com
   - DOMAIN-SUFFIX,learnbets.xyz
   - DOMAIN-SUFFIX,learnblackjack.academy
+  - DOMAIN-SUFFIX,learnblackjack.xyz
   - DOMAIN-SUFFIX,learnblackjacklab.com
   - DOMAIN-SUFFIX,learncasinogames.online
   - DOMAIN-SUFFIX,learnerafrica.com
@@ -425511,11 +425549,13 @@ payload:
   - DOMAIN-SUFFIX,leon-casino-2bkm9.xyz
   - DOMAIN-SUFFIX,leon-casino-2bsgl.sbs
   - DOMAIN-SUFFIX,leon-casino-2d1ik.club
+  - DOMAIN-SUFFIX,leon-casino-2hjor.top
   - DOMAIN-SUFFIX,leon-casino-2im87.pro
   - DOMAIN-SUFFIX,leon-casino-2jdnz.xyz
   - DOMAIN-SUFFIX,leon-casino-2py0m.xyz
   - DOMAIN-SUFFIX,leon-casino-2rduw.xyz
   - DOMAIN-SUFFIX,leon-casino-2rf4q.buzz
+  - DOMAIN-SUFFIX,leon-casino-2s27k.top
   - DOMAIN-SUFFIX,leon-casino-2sgr2.pro
   - DOMAIN-SUFFIX,leon-casino-2ue7n.info
   - DOMAIN-SUFFIX,leon-casino-2vwyw.buzz
@@ -425610,6 +425650,7 @@ payload:
   - DOMAIN-SUFFIX,leon-casino-7l9w9.buzz
   - DOMAIN-SUFFIX,leon-casino-7nc0f.life
   - DOMAIN-SUFFIX,leon-casino-7phq5.top
+  - DOMAIN-SUFFIX,leon-casino-7prv3.xyz
   - DOMAIN-SUFFIX,leon-casino-7qbvy.lol
   - DOMAIN-SUFFIX,leon-casino-7s17f.xyz
   - DOMAIN-SUFFIX,leon-casino-7sbsv.icu
@@ -425701,6 +425742,7 @@ payload:
   - DOMAIN-SUFFIX,leon-casino-c862q.club
   - DOMAIN-SUFFIX,leon-casino-c8vp8.top
   - DOMAIN-SUFFIX,leon-casino-ca.com
+  - DOMAIN-SUFFIX,leon-casino-ca4qe.xyz
   - DOMAIN-SUFFIX,leon-casino-cb3ms.top
   - DOMAIN-SUFFIX,leon-casino-cbqku.xyz
   - DOMAIN-SUFFIX,leon-casino-cco7v.cfd
@@ -425709,6 +425751,7 @@ payload:
   - DOMAIN-SUFFIX,leon-casino-cgb.top
   - DOMAIN-SUFFIX,leon-casino-cgb2.top
   - DOMAIN-SUFFIX,leon-casino-ch0xi.top
+  - DOMAIN-SUFFIX,leon-casino-chqbg.top
   - DOMAIN-SUFFIX,leon-casino-cimzd.top
   - DOMAIN-SUFFIX,leon-casino-cjzs2.top
   - DOMAIN-SUFFIX,leon-casino-ck1wq.pro
@@ -425893,7 +425936,9 @@ payload:
   - DOMAIN-SUFFIX,leon-casino-l314t.top
   - DOMAIN-SUFFIX,leon-casino-l3xq7.life
   - DOMAIN-SUFFIX,leon-casino-l5bi8.xyz
+  - DOMAIN-SUFFIX,leon-casino-l68tz.top
   - DOMAIN-SUFFIX,leon-casino-l6sve.buzz
+  - DOMAIN-SUFFIX,leon-casino-lcjjt.xyz
   - DOMAIN-SUFFIX,leon-casino-leknp.blog
   - DOMAIN-SUFFIX,leon-casino-lh15u.lol
   - DOMAIN-SUFFIX,leon-casino-lkn70.cfd
@@ -425949,6 +425994,7 @@ payload:
   - DOMAIN-SUFFIX,leon-casino-o52bk.blog
   - DOMAIN-SUFFIX,leon-casino-o67x7.buzz
   - DOMAIN-SUFFIX,leon-casino-o6mrn.icu
+  - DOMAIN-SUFFIX,leon-casino-o8h1z.xyz
   - DOMAIN-SUFFIX,leon-casino-o8kx2.cfd
   - DOMAIN-SUFFIX,leon-casino-oatdt.sbs
   - DOMAIN-SUFFIX,leon-casino-odfk1.icu
@@ -425984,6 +426030,7 @@ payload:
   - DOMAIN-SUFFIX,leon-casino-pforo.xyz
   - DOMAIN-SUFFIX,leon-casino-pgzls.xyz
   - DOMAIN-SUFFIX,leon-casino-phl3j.life
+  - DOMAIN-SUFFIX,leon-casino-pjjxe.top
   - DOMAIN-SUFFIX,leon-casino-pktjg.club
   - DOMAIN-SUFFIX,leon-casino-place.ru
   - DOMAIN-SUFFIX,leon-casino-playroom.ru
@@ -426074,12 +426121,15 @@ payload:
   - DOMAIN-SUFFIX,leon-casino-t7p5q.club
   - DOMAIN-SUFFIX,leon-casino-tbnlw.xyz
   - DOMAIN-SUFFIX,leon-casino-tdswq.blog
+  - DOMAIN-SUFFIX,leon-casino-teoxs.xyz
+  - DOMAIN-SUFFIX,leon-casino-tgnyy.top
   - DOMAIN-SUFFIX,leon-casino-tgv6v.xyz
   - DOMAIN-SUFFIX,leon-casino-thhbs.club
   - DOMAIN-SUFFIX,leon-casino-tj1ml.info
   - DOMAIN-SUFFIX,leon-casino-tmmlu.top
   - DOMAIN-SUFFIX,leon-casino-tn0vx.xyz
   - DOMAIN-SUFFIX,leon-casino-top.buzz
+  - DOMAIN-SUFFIX,leon-casino-torr0.top
   - DOMAIN-SUFFIX,leon-casino-tp213.lol
   - DOMAIN-SUFFIX,leon-casino-tqb53.top
   - DOMAIN-SUFFIX,leon-casino-tqv9c.club
@@ -426182,6 +426232,7 @@ payload:
   - DOMAIN-SUFFIX,leon-casino-zerkalo1.ru
   - DOMAIN-SUFFIX,leon-casino-zerkalo2.ru
   - DOMAIN-SUFFIX,leon-casino-zerkalo3.ru
+  - DOMAIN-SUFFIX,leon-casino-zfqr5.top
   - DOMAIN-SUFFIX,leon-casino-zhik0.xyz
   - DOMAIN-SUFFIX,leon-casino-zk5nt.xyz
   - DOMAIN-SUFFIX,leon-casino-zkjdi.top
@@ -426221,6 +426272,7 @@ payload:
   - DOMAIN-SUFFIX,leon-casino2026.site
   - DOMAIN-SUFFIX,leon-casino222.top
   - DOMAIN-SUFFIX,leon-casino231.top
+  - DOMAIN-SUFFIX,leon-casino276.buzz
   - DOMAIN-SUFFIX,leon-casino280.top
   - DOMAIN-SUFFIX,leon-casino3.buzz
   - DOMAIN-SUFFIX,leon-casino328.cyou
@@ -426372,6 +426424,7 @@ payload:
   - DOMAIN-SUFFIX,leon135.bet
   - DOMAIN-SUFFIX,leon14.bet
   - DOMAIN-SUFFIX,leon143.bet
+  - DOMAIN-SUFFIX,leon150.bet
   - DOMAIN-SUFFIX,leon151.bet
   - DOMAIN-SUFFIX,leon157.bet
   - DOMAIN-SUFFIX,leon159.bet
@@ -426614,7 +426667,9 @@ payload:
   - DOMAIN-SUFFIX,leonbets-11play.xyz
   - DOMAIN-SUFFIX,leonbets-12play.xyz
   - DOMAIN-SUFFIX,leonbets-13play.xyz
+  - DOMAIN-SUFFIX,leonbets-16d1.xyz
   - DOMAIN-SUFFIX,leonbets-16play.xyz
+  - DOMAIN-SUFFIX,leonbets-1b54.xyz
   - DOMAIN-SUFFIX,leonbets-1edu.xyz
   - DOMAIN-SUFFIX,leonbets-1hnp.xyz
   - DOMAIN-SUFFIX,leonbets-1iv63.sbs
@@ -426678,11 +426733,13 @@ payload:
   - DOMAIN-SUFFIX,leonbets-casino-0jm9.buzz
   - DOMAIN-SUFFIX,leonbets-casino-0qhp.buzz
   - DOMAIN-SUFFIX,leonbets-casino-14rh.buzz
+  - DOMAIN-SUFFIX,leonbets-casino-17zao.xyz
   - DOMAIN-SUFFIX,leonbets-casino-1aly.buzz
   - DOMAIN-SUFFIX,leonbets-casino-1c7j.buzz
   - DOMAIN-SUFFIX,leonbets-casino-1jjp.buzz
   - DOMAIN-SUFFIX,leonbets-casino-1jrul.icu
   - DOMAIN-SUFFIX,leonbets-casino-1p1s0.cfd
+  - DOMAIN-SUFFIX,leonbets-casino-23gm2.top
   - DOMAIN-SUFFIX,leonbets-casino-26y1q.lol
   - DOMAIN-SUFFIX,leonbets-casino-2709.buzz
   - DOMAIN-SUFFIX,leonbets-casino-2n33.buzz
@@ -426919,6 +426976,7 @@ payload:
   - DOMAIN-SUFFIX,leonbets-casino-o6ty.buzz
   - DOMAIN-SUFFIX,leonbets-casino-o8eh.buzz
   - DOMAIN-SUFFIX,leonbets-casino-oe6u.buzz
+  - DOMAIN-SUFFIX,leonbets-casino-oeeqf.top
   - DOMAIN-SUFFIX,leonbets-casino-ogo3.buzz
   - DOMAIN-SUFFIX,leonbets-casino-oix5y.xyz
   - DOMAIN-SUFFIX,leonbets-casino-ome1.xyz
@@ -427581,6 +427639,7 @@ payload:
   - DOMAIN-SUFFIX,leoncasino276.buzz
   - DOMAIN-SUFFIX,leoncasino277.buzz
   - DOMAIN-SUFFIX,leoncasino278.buzz
+  - DOMAIN-SUFFIX,leoncasino279.buzz
   - DOMAIN-SUFFIX,leoncasino280.buzz
   - DOMAIN-SUFFIX,leoncasino300.lat
   - DOMAIN-SUFFIX,leoncasino34.buzz
@@ -434282,6 +434341,7 @@ payload:
   - DOMAIN-SUFFIX,lordcasino438.com
   - DOMAIN-SUFFIX,lordcasino439.com
   - DOMAIN-SUFFIX,lordcasino596.cam
+  - DOMAIN-SUFFIX,lordcasino609.cam
   - DOMAIN-SUFFIX,lordcasino73822.top
   - DOMAIN-SUFFIX,lordcasinogir.info
   - DOMAIN-SUFFIX,lordcasinoresmigiris-9cx6.icu
@@ -436099,6 +436159,7 @@ payload:
   - DOMAIN-SUFFIX,lucky-block-casino.co
   - DOMAIN-SUFFIX,lucky-block-casino.info
   - DOMAIN-SUFFIX,lucky-block-casino.io
+  - DOMAIN-SUFFIX,lucky-block-casino.org
   - DOMAIN-SUFFIX,lucky-block-casino-be.com
   - DOMAIN-SUFFIX,lucky-block-casino-es.top
   - DOMAIN-SUFFIX,lucky-block-casino-osterreich.com
@@ -436370,7 +436431,6 @@ payload:
   - DOMAIN-SUFFIX,lucky-nordic-casino.com
   - DOMAIN-SUFFIX,lucky-nugget-casino-ca.com
   - DOMAIN-SUFFIX,lucky-nugget-casino-canada-play.com
-  - DOMAIN-SUFFIX,lucky-nugget-casino-casino-no.com
   - DOMAIN-SUFFIX,lucky-nugget-casino-new-zealand.com
   - DOMAIN-SUFFIX,lucky-nugget-casino-official.com
   - DOMAIN-SUFFIX,lucky-nugget-casino-online.com
@@ -437452,6 +437512,7 @@ payload:
   - DOMAIN-SUFFIX,luckychoo-casino.com
   - DOMAIN-SUFFIX,luckycircus.com
   - DOMAIN-SUFFIX,luckycircus-casino.ca
+  - DOMAIN-SUFFIX,luckycircus-casino.com
   - DOMAIN-SUFFIX,luckycircus-casino.org
   - DOMAIN-SUFFIX,luckycircus-casino-ca.com
   - DOMAIN-SUFFIX,luckycircus1.com
@@ -451110,7 +451171,6 @@ payload:
   - DOMAIN-SUFFIX,mariobet557.com
   - DOMAIN-SUFFIX,mariobet558.com
   - DOMAIN-SUFFIX,mariobet559.com
-  - DOMAIN-SUFFIX,mariobet574.com
   - DOMAIN-SUFFIX,mariobet611.com
   - DOMAIN-SUFFIX,mariobet689.com
   - DOMAIN-SUFFIX,mariobet69.org
@@ -451241,6 +451301,7 @@ payload:
   - DOMAIN-SUFFIX,mariobetresmi.icu
   - DOMAIN-SUFFIX,mariobetresmi.top
   - DOMAIN-SUFFIX,mariobetresmi.xyz
+  - DOMAIN-SUFFIX,mariobetresmiadres.com
   - DOMAIN-SUFFIX,mariobetresmiadresi.icu
   - DOMAIN-SUFFIX,mariobetresmiadresim.vip
   - DOMAIN-SUFFIX,mariobetresmiadresin.icu
@@ -452659,7 +452720,6 @@ payload:
   - DOMAIN-SUFFIX,mastogelvip.com
   - DOMAIN-SUFFIX,mastototogel.com
   - DOMAIN-SUFFIX,mastplay.poker
-  - DOMAIN-SUFFIX,mastro777.bet
   - DOMAIN-SUFFIX,masuk-828bet.com
   - DOMAIN-SUFFIX,masuk-a88bet.com
   - DOMAIN-SUFFIX,masuk-acgwin.xyz
@@ -452816,7 +452876,6 @@ payload:
   - DOMAIN-SUFFIX,matadorbetadresi-guncel.cam
   - DOMAIN-SUFFIX,matadorbetgiris.org
   - DOMAIN-SUFFIX,matadorbetgirislinki.live
-  - DOMAIN-SUFFIX,matadorbetgit.xyz
   - DOMAIN-SUFFIX,matadorbetlive.casino
   - DOMAIN-SUFFIX,matadorbetoffcical.casino
   - DOMAIN-SUFFIX,matadorbetonline-giris.cam
@@ -455989,7 +456048,6 @@ payload:
   - DOMAIN-SUFFIX,maxwin25-mobile.space
   - DOMAIN-SUFFIX,maxwin25-top.online
   - DOMAIN-SUFFIX,maxwin25-top.site
-  - DOMAIN-SUFFIX,maxwin288.online
   - DOMAIN-SUFFIX,maxwin288-akses.com
   - DOMAIN-SUFFIX,maxwin288-link.com
   - DOMAIN-SUFFIX,maxwin288-link.fun
@@ -456027,7 +456085,6 @@ payload:
   - DOMAIN-SUFFIX,maxwin4d.site
   - DOMAIN-SUFFIX,maxwin4d.store
   - DOMAIN-SUFFIX,maxwin4d.win
-  - DOMAIN-SUFFIX,maxwin4da.lol
   - DOMAIN-SUFFIX,maxwin500.id
   - DOMAIN-SUFFIX,maxwin5000b1.com
   - DOMAIN-SUFFIX,maxwin5000l.com
@@ -456144,7 +456201,6 @@ payload:
   - DOMAIN-SUFFIX,maxwin89p.xyz
   - DOMAIN-SUFFIX,maxwin89play.pro
   - DOMAIN-SUFFIX,maxwin89w14.com
-  - DOMAIN-SUFFIX,maxwin89w15.com
   - DOMAIN-SUFFIX,maxwin89w6.com
   - DOMAIN-SUFFIX,maxwin8kd.life
   - DOMAIN-SUFFIX,maxwin9.com
@@ -465648,6 +465704,7 @@ payload:
   - DOMAIN-SUFFIX,melbet-xke88.cam
   - DOMAIN-SUFFIX,melbet-xkj55.sbs
   - DOMAIN-SUFFIX,melbet-xkm7.top
+  - DOMAIN-SUFFIX,melbet-xla.top
   - DOMAIN-SUFFIX,melbet-xlh52.cam
   - DOMAIN-SUFFIX,melbet-xlq.top
   - DOMAIN-SUFFIX,melbet-xlr.top
@@ -467299,8 +467356,6 @@ payload:
   - DOMAIN-SUFFIX,melbetopen.com
   - DOMAIN-SUFFIX,melbetopen.net
   - DOMAIN-SUFFIX,melbetopp.xyz
-  - DOMAIN-SUFFIX,melbetor1k2wy.pro
-  - DOMAIN-SUFFIX,melbetor5tzpv.pro
   - DOMAIN-SUFFIX,melbetor9dgxq.pro
   - DOMAIN-SUFFIX,melbetora2xwv.pro
   - DOMAIN-SUFFIX,melbetoragf5j.pro
@@ -468630,7 +468685,6 @@ payload:
   - DOMAIN-SUFFIX,mentari88.shop
   - DOMAIN-SUFFIX,mentaricuan.xyz
   - DOMAIN-SUFFIX,mentarijitulancar.com
-  - DOMAIN-SUFFIX,mentarijituzeus.com
   - DOMAIN-SUFFIX,mentarivvip3.xyz
   - DOMAIN-SUFFIX,mentimun.xyz
   - DOMAIN-SUFFIX,mentionfunnel.com
@@ -469732,8 +469786,10 @@ payload:
   - DOMAIN-SUFFIX,meritbetfortune.com
   - DOMAIN-SUFFIX,meritbetgercekadres.vip
   - DOMAIN-SUFFIX,meritbetgercekgiris.com
+  - DOMAIN-SUFFIX,meritbetgir.com
   - DOMAIN-SUFFIX,meritbetgir.info
   - DOMAIN-SUFFIX,meritbetgir.xyz
+  - DOMAIN-SUFFIX,meritbetgir-xyz.com
   - DOMAIN-SUFFIX,meritbetgir1.vip
   - DOMAIN-SUFFIX,meritbetgir2026guncel.icu
   - DOMAIN-SUFFIX,meritbetgirguncel.com
@@ -469867,6 +469923,9 @@ payload:
   - DOMAIN-SUFFIX,meritbetturkiye2026-tr.com
   - DOMAIN-SUFFIX,meritbetturkiyeadres.xyz
   - DOMAIN-SUFFIX,meritbetturkiyegiris.xyz
+  - DOMAIN-SUFFIX,meritbetturkiyegirisadres.com
+  - DOMAIN-SUFFIX,meritbetturkiyegiristr.com
+  - DOMAIN-SUFFIX,meritbetturkiyeguncelresmigirisadres.com
   - DOMAIN-SUFFIX,meritbettv.com
   - DOMAIN-SUFFIX,meritbetvipgiris.com
   - DOMAIN-SUFFIX,meritbetvipgiris.one
@@ -474612,7 +474671,6 @@ payload:
   - DOMAIN-SUFFIX,mjm789.xyz
   - DOMAIN-SUFFIX,mjojobet10096.com
   - DOMAIN-SUFFIX,mjojobet1175.com
-  - DOMAIN-SUFFIX,mjojobet534.xyz
   - DOMAIN-SUFFIX,mjojobet8219.com
   - DOMAIN-SUFFIX,mjoyd-seniorenbetreuung.ch
   - DOMAIN-SUFFIX,mjp.casino
@@ -475190,8 +475248,6 @@ payload:
   - DOMAIN-SUFFIX,mobil-jojobet.cfd
   - DOMAIN-SUFFIX,mobil-jojobet.com
   - DOMAIN-SUFFIX,mobil-jojobet-adres.com
-  - DOMAIN-SUFFIX,mobil-jojobet-adres.vip
-  - DOMAIN-SUFFIX,mobil-jojobet-bahis.com
   - DOMAIN-SUFFIX,mobil-jojobet-bonus.com
   - DOMAIN-SUFFIX,mobil-jojobet-discount.com
   - DOMAIN-SUFFIX,mobil-jojobet-giris.co
@@ -475244,7 +475300,6 @@ payload:
   - DOMAIN-SUFFIX,mobilcasinot.se
   - DOMAIN-SUFFIX,mobilden-jojobet.icu
   - DOMAIN-SUFFIX,mobilden-jojobet-gir.com
-  - DOMAIN-SUFFIX,mobilden-jojobet-giris.com
   - DOMAIN-SUFFIX,mobilden-jojobet-girisi.icu
   - DOMAIN-SUFFIX,mobile-18joycasino-amp.ru
   - DOMAIN-SUFFIX,mobile-1xbet-casino-lab.digital
@@ -480491,7 +480546,6 @@ payload:
   - DOMAIN-SUFFIX,mostbet-pk2.com
   - DOMAIN-SUFFIX,mostbet-pk24.com
   - DOMAIN-SUFFIX,mostbet-pk4.com
-  - DOMAIN-SUFFIX,mostbet-pk9.com
   - DOMAIN-SUFFIX,mostbet-pkd81.cam
   - DOMAIN-SUFFIX,mostbet-pkm53.cfd
   - DOMAIN-SUFFIX,mostbet-pl.bet
@@ -482006,7 +482060,6 @@ payload:
   - DOMAIN-SUFFIX,mostbetonlinecasino.info
   - DOMAIN-SUFFIX,mostbetonlinecasino-kz.com
   - DOMAIN-SUFFIX,mostbetonlinecasinokz.com
-  - DOMAIN-SUFFIX,mostbetor.com
   - DOMAIN-SUFFIX,mostbetpk-casino.xyz
   - DOMAIN-SUFFIX,mostbetpk-casinoo.com
   - DOMAIN-SUFFIX,mostbetplay-kaz.com
@@ -485062,6 +485115,7 @@ payload:
   - DOMAIN-SUFFIX,mv6.casino
   - DOMAIN-SUFFIX,mv66.app
   - DOMAIN-SUFFIX,mv66.biz
+  - DOMAIN-SUFFIX,mv66.casino
   - DOMAIN-SUFFIX,mv66.dev
   - DOMAIN-SUFFIX,mv66.game
   - DOMAIN-SUFFIX,mv66.icu
@@ -486157,7 +486211,6 @@ payload:
   - DOMAIN-SUFFIX,mynameiscandy5.com
   - DOMAIN-SUFFIX,mynameisjm.store
   - DOMAIN-SUFFIX,mynet-sohbet.online
-  - DOMAIN-SUFFIX,mynet-sohbet.site
   - DOMAIN-SUFFIX,mynetsohbetsitesi.net
   - DOMAIN-SUFFIX,mynetsohbetsitesi.online
   - DOMAIN-SUFFIX,mynetsohbetsitesi.site
@@ -487218,6 +487271,7 @@ payload:
   - DOMAIN-SUFFIX,n98-slot.com
   - DOMAIN-SUFFIX,n980.casino
   - DOMAIN-SUFFIX,n986.com
+  - DOMAIN-SUFFIX,n987h.com
   - DOMAIN-SUFFIX,n9899.casino
   - DOMAIN-SUFFIX,n98ee.com
   - DOMAIN-SUFFIX,n98kk.com
@@ -488383,7 +488437,6 @@ payload:
   - DOMAIN-SUFFIX,natcasinoutansvensklicens.org
   - DOMAIN-SUFFIX,natcasinoutansvensklicens.se
   - DOMAIN-SUFFIX,natchcasinos.pl
-  - DOMAIN-SUFFIX,nathan-corbett.com
   - DOMAIN-SUFFIX,nathan-winter.com
   - DOMAIN-SUFFIX,nathanallenpinard.com
   - DOMAIN-SUFFIX,nathangamble.net
@@ -488533,7 +488586,6 @@ payload:
   - DOMAIN-SUFFIX,nationalcasino-argentina.net
   - DOMAIN-SUFFIX,nationalcasino-at.org
   - DOMAIN-SUFFIX,nationalcasino-au.biz
-  - DOMAIN-SUFFIX,nationalcasino-au.sbs
   - DOMAIN-SUFFIX,nationalcasino-au.win
   - DOMAIN-SUFFIX,nationalcasino-au1.com
   - DOMAIN-SUFFIX,nationalcasino-aud.com
@@ -490202,7 +490254,6 @@ payload:
   - DOMAIN-SUFFIX,neon54casino.games
   - DOMAIN-SUFFIX,neon54casino.gr
   - DOMAIN-SUFFIX,neon54casino.info
-  - DOMAIN-SUFFIX,neon54casino.top
   - DOMAIN-SUFFIX,neon54casino.uk
   - DOMAIN-SUFFIX,neon54casino-au.com
   - DOMAIN-SUFFIX,neon54casino-be.com
@@ -491683,6 +491734,7 @@ payload:
   - DOMAIN-SUFFIX,new013.com
   - DOMAIN-SUFFIX,new014.com
   - DOMAIN-SUFFIX,new1-ovoslot.com
+  - DOMAIN-SUFFIX,new109.com
   - DOMAIN-SUFFIX,new11xplay.pink
   - DOMAIN-SUFFIX,new11xplay2026.com
   - DOMAIN-SUFFIX,new11xplay2027.club
@@ -496799,6 +496851,7 @@ payload:
   - DOMAIN-SUFFIX,nordscasinodeutschland.com
   - DOMAIN-SUFFIX,nordscasinonederland.com
   - DOMAIN-SUFFIX,nordsland.com
+  - DOMAIN-SUFFIX,nordslot-casino.com
   - DOMAIN-SUFFIX,nordslot-casino.net
   - DOMAIN-SUFFIX,nordwind-handels.de
   - DOMAIN-SUFFIX,nordwind-logistik.org
@@ -509811,6 +509864,7 @@ payload:
   - DOMAIN-SUFFIX,onjabet-23322.top
   - DOMAIN-SUFFIX,onjabet-29152.top
   - DOMAIN-SUFFIX,onjabet-30576.top
+  - DOMAIN-SUFFIX,onjabet-32993.top
   - DOMAIN-SUFFIX,onjabet-35108.top
   - DOMAIN-SUFFIX,onjabet-35136.top
   - DOMAIN-SUFFIX,onjabet-36035.top
@@ -511485,6 +511539,7 @@ payload:
   - DOMAIN-SUFFIX,onlinecasino25.com
   - DOMAIN-SUFFIX,onlinecasino26.cyou
   - DOMAIN-SUFFIX,onlinecasino2win.com
+  - DOMAIN-SUFFIX,onlinecasino36.com
   - DOMAIN-SUFFIX,onlinecasino365.blog
   - DOMAIN-SUFFIX,onlinecasino365.cloud
   - DOMAIN-SUFFIX,onlinecasino365.com
@@ -513431,6 +513486,7 @@ payload:
   - DOMAIN-SUFFIX,onwin2258.com
   - DOMAIN-SUFFIX,onwin2259.com
   - DOMAIN-SUFFIX,onwin2296.com
+  - DOMAIN-SUFFIX,onwin3233.com
   - DOMAIN-SUFFIX,onwin365.com
   - DOMAIN-SUFFIX,onwin390.com
   - DOMAIN-SUFFIX,onwin4156.com
@@ -517134,6 +517190,7 @@ payload:
   - DOMAIN-SUFFIX,palace303lwwinwin.site
   - DOMAIN-SUFFIX,palace88app.com
   - DOMAIN-SUFFIX,palace88bet.space
+  - DOMAIN-SUFFIX,palace88betvip.com
   - DOMAIN-SUFFIX,palace88betvip.net
   - DOMAIN-SUFFIX,palace88betz.org
   - DOMAIN-SUFFIX,palacebet.com
@@ -517144,6 +517201,7 @@ payload:
   - DOMAIN-SUFFIX,palacebet-worldcup.icu
   - DOMAIN-SUFFIX,palacebet305.com
   - DOMAIN-SUFFIX,palacebet307.com
+  - DOMAIN-SUFFIX,palacebet309.com
   - DOMAIN-SUFFIX,palacebetcasinoo.com
   - DOMAIN-SUFFIX,palacebetgunceltr.xyz
   - DOMAIN-SUFFIX,palacebetingirisitr.icu
@@ -517577,6 +517635,7 @@ payload:
   - DOMAIN-SUFFIX,panalo49.com
   - DOMAIN-SUFFIX,panalo567.com
   - DOMAIN-SUFFIX,panalo6.cc
+  - DOMAIN-SUFFIX,panalo66.mobi
   - DOMAIN-SUFFIX,panalo666ko.com
   - DOMAIN-SUFFIX,panalo777.best
   - DOMAIN-SUFFIX,panalo777f.com
@@ -518941,7 +519000,6 @@ payload:
   - DOMAIN-SUFFIX,paripulsepk.com
   - DOMAIN-SUFFIX,paripulsetn.com
   - DOMAIN-SUFFIX,parirnatchcasino.com
-  - DOMAIN-SUFFIX,pariru.kz
   - DOMAIN-SUFFIX,paris-bet.org
   - DOMAIN-SUFFIX,paris-lottery.com
   - DOMAIN-SUFFIX,paris-poker-casinos.info
@@ -520574,9 +520632,7 @@ payload:
   - DOMAIN-SUFFIX,pasacasino99.com
   - DOMAIN-SUFFIX,pasacasino999.com
   - DOMAIN-SUFFIX,pasacasinoadresin.com
-  - DOMAIN-SUFFIX,pasacasinoamp.xyz
   - DOMAIN-SUFFIX,pasacasinocu.com
-  - DOMAIN-SUFFIX,pasacasinoduyuru.com
   - DOMAIN-SUFFIX,pasacasinoduyuru1.com
   - DOMAIN-SUFFIX,pasacasinoerp.com
   - DOMAIN-SUFFIX,pasacasinogir.vip
@@ -520596,7 +520652,6 @@ payload:
   - DOMAIN-SUFFIX,pasacasinotekadresi.com
   - DOMAIN-SUFFIX,pasacasinotr-org.icu
   - DOMAIN-SUFFIX,pasacasinoturkey.icu
-  - DOMAIN-SUFFIX,pasacasinouyelik.com
   - DOMAIN-SUFFIX,pasacasinox.com
   - DOMAIN-SUFFIX,pasacasinoyenigir.vip
   - DOMAIN-SUFFIX,pasacasinoyorumlari.com
@@ -520808,7 +520863,6 @@ payload:
   - DOMAIN-SUFFIX,passalaparola.net
   - DOMAIN-SUFFIX,passbetcasino.pro
   - DOMAIN-SUFFIX,passionatelier.live
-  - DOMAIN-SUFFIX,passionatephotos.net
   - DOMAIN-SUFFIX,passioncasino-app.com
   - DOMAIN-SUFFIX,passionequus.com
   - DOMAIN-SUFFIX,passionpoker.fr
@@ -521849,7 +521903,6 @@ payload:
   - DOMAIN-SUFFIX,paywithpain.xyz
   - DOMAIN-SUFFIX,payyme-slots.cfd
   - DOMAIN-SUFFIX,payzcasinoar.com
-  - DOMAIN-SUFFIX,payzcasinoca.xyz
   - DOMAIN-SUFFIX,payzcasinocl.com
   - DOMAIN-SUFFIX,paz.bet
   - DOMAIN-SUFFIX,paz99w.com
@@ -526222,7 +526275,6 @@ payload:
   - DOMAIN-SUFFIX,piabellacasino-guncel.icu
   - DOMAIN-SUFFIX,piabellacasino-guncel2026.icu
   - DOMAIN-SUFFIX,piabellacasino-gunceladrese.icu
-  - DOMAIN-SUFFIX,piabellacasino-gunceladresi.icu
   - DOMAIN-SUFFIX,piabellacasino-gunceladresleri.icu
   - DOMAIN-SUFFIX,piabellacasino-guncelgiris.icu
   - DOMAIN-SUFFIX,piabellacasino-login.icu
@@ -540691,12 +540743,10 @@ payload:
   - DOMAIN-SUFFIX,playarkpoker.com
   - DOMAIN-SUFFIX,playasyoubingo.com
   - DOMAIN-SUFFIX,playatbettycasino.com
-  - DOMAIN-SUFFIX,playatcanadaonlinecasinos.com
   - DOMAIN-SUFFIX,playatharrys.co
   - DOMAIN-SUFFIX,playatharrys.com
   - DOMAIN-SUFFIX,playatmgmgrand.com
   - DOMAIN-SUFFIX,playatmirage.com
-  - DOMAIN-SUFFIX,playatonlinecasinoscanada.com
   - DOMAIN-SUFFIX,playau-casino.com
   - DOMAIN-SUFFIX,playaucasino.com
   - DOMAIN-SUFFIX,playaud.com
@@ -541298,6 +541348,7 @@ payload:
   - DOMAIN-SUFFIX,playfortunacasino.party
   - DOMAIN-SUFFIX,playfortunacasino.ru
   - DOMAIN-SUFFIX,playfortunacasino.space
+  - DOMAIN-SUFFIX,playfortunacasino.xyz
   - DOMAIN-SUFFIX,playfortunacasino-play.ru
   - DOMAIN-SUFFIX,playfortunacasino777.online
   - DOMAIN-SUFFIX,playfortunacasinobest.live
@@ -542697,7 +542748,6 @@ payload:
   - DOMAIN-SUFFIX,plushcasino.life
   - DOMAIN-SUFFIX,plushjack-casino.com
   - DOMAIN-SUFFIX,plushjack-casino.ink
-  - DOMAIN-SUFFIX,plusmpoid.com
   - DOMAIN-SUFFIX,plusone-blackjack.com
   - DOMAIN-SUFFIX,pluspearl.xyz
   - DOMAIN-SUFFIX,plusphcasinoph.com
@@ -544090,6 +544140,7 @@ payload:
   - DOMAIN-SUFFIX,pokerbob.net
   - DOMAIN-SUFFIX,pokerboee.com
   - DOMAIN-SUFFIX,pokerboer.nl
+  - DOMAIN-SUFFIX,pokerboid.com
   - DOMAIN-SUFFIX,pokerbois.com
   - DOMAIN-SUFFIX,pokerbola.bet
   - DOMAIN-SUFFIX,pokerbola.cc
@@ -547409,7 +547460,6 @@ payload:
   - DOMAIN-SUFFIX,pokerklas749.com
   - DOMAIN-SUFFIX,pokerklas750.com
   - DOMAIN-SUFFIX,pokerklas763.cam
-  - DOMAIN-SUFFIX,pokerklas767.cam
   - DOMAIN-SUFFIX,pokerklas900.com
   - DOMAIN-SUFFIX,pokerklasadres.vip
   - DOMAIN-SUFFIX,pokerklasagiris.icu
@@ -555781,6 +555831,7 @@ payload:
   - DOMAIN-SUFFIX,qq628.live
   - DOMAIN-SUFFIX,qq6661.com
   - DOMAIN-SUFFIX,qq6664.com
+  - DOMAIN-SUFFIX,qq68q.com
   - DOMAIN-SUFFIX,qq7669.com
   - DOMAIN-SUFFIX,qq77.asia
   - DOMAIN-SUFFIX,qq77.poker
@@ -555831,6 +555882,7 @@ payload:
   - DOMAIN-SUFFIX,qq88-wins.cloud
   - DOMAIN-SUFFIX,qq880.casino
   - DOMAIN-SUFFIX,qq88006.com
+  - DOMAIN-SUFFIX,qq881a1.com
   - DOMAIN-SUFFIX,qq882.casino
   - DOMAIN-SUFFIX,qq882.com
   - DOMAIN-SUFFIX,qq8821-slot.link
@@ -555888,11 +555940,13 @@ payload:
   - DOMAIN-SUFFIX,qq8894.casino
   - DOMAIN-SUFFIX,qq8894.com
   - DOMAIN-SUFFIX,qq889r.com
+  - DOMAIN-SUFFIX,qq88asdzxc.com
   - DOMAIN-SUFFIX,qq88asiabbni.com
   - DOMAIN-SUFFIX,qq88asiagud.com
   - DOMAIN-SUFFIX,qq88asiagud.net
   - DOMAIN-SUFFIX,qq88asiamenarik.com
   - DOMAIN-SUFFIX,qq88b.casino
+  - DOMAIN-SUFFIX,qq88bd1.com
   - DOMAIN-SUFFIX,qq88betmaster.com
   - DOMAIN-SUFFIX,qq88betslot.net
   - DOMAIN-SUFFIX,qq88betsport.site
@@ -555934,6 +555988,7 @@ payload:
   - DOMAIN-SUFFIX,qq999.poker
   - DOMAIN-SUFFIX,qq999bet.casino
   - DOMAIN-SUFFIX,qq999bet.poker
+  - DOMAIN-SUFFIX,qqad1.com
   - DOMAIN-SUFFIX,qqalfa.vip
   - DOMAIN-SUFFIX,qqalfaslot.org
   - DOMAIN-SUFFIX,qqalienpoker.app
@@ -556019,6 +556074,7 @@ payload:
   - DOMAIN-SUFFIX,qqdomino.xyz
   - DOMAIN-SUFFIX,qqe.casino
   - DOMAIN-SUFFIX,qqe.poker
+  - DOMAIN-SUFFIX,qqea1.com
   - DOMAIN-SUFFIX,qqecasino.cam
   - DOMAIN-SUFFIX,qqee-app.casino
   - DOMAIN-SUFFIX,qqee-win.com
@@ -557154,6 +557210,7 @@ payload:
   - DOMAIN-SUFFIX,quranlite.id
   - DOMAIN-SUFFIX,qusabaslots.xyz
   - DOMAIN-SUFFIX,quuq-casino.buzz
+  - DOMAIN-SUFFIX,quyquytam8.com
   - DOMAIN-SUFFIX,qv8.casino
   - DOMAIN-SUFFIX,qva.casino
   - DOMAIN-SUFFIX,qve4.com
@@ -564476,7 +564533,6 @@ payload:
   - DOMAIN-SUFFIX,redslotsa.com
   - DOMAIN-SUFFIX,redslotsin.com
   - DOMAIN-SUFFIX,redslotsno.com
-  - DOMAIN-SUFFIX,redslotsvip.com
   - DOMAIN-SUFFIX,redspin-casino.best
   - DOMAIN-SUFFIX,redspin-casino.online
   - DOMAIN-SUFFIX,redspin-casino-bet.com
@@ -567864,7 +567920,6 @@ payload:
   - DOMAIN-SUFFIX,revo-slots.monster
   - DOMAIN-SUFFIX,revo-slots.net
   - DOMAIN-SUFFIX,revo-slots-it.site
-  - DOMAIN-SUFFIX,revo-win.com
   - DOMAIN-SUFFIX,revo138.com
   - DOMAIN-SUFFIX,revocasino-at.com
   - DOMAIN-SUFFIX,revocasino-ca.com
@@ -568099,7 +568154,6 @@ payload:
   - DOMAIN-SUFFIX,revou.pro
   - DOMAIN-SUFFIX,revslots.de
   - DOMAIN-SUFFIX,revslots.life
-  - DOMAIN-SUFFIX,revslots.pics
   - DOMAIN-SUFFIX,revslots-fr.com
   - DOMAIN-SUFFIX,revueblackjack.com
   - DOMAIN-SUFFIX,revuecasinos.com
@@ -569082,7 +569136,6 @@ payload:
   - DOMAIN-SUFFIX,rick-y-casino.com
   - DOMAIN-SUFFIX,rick88.casino
   - DOMAIN-SUFFIX,rickpokerleague.com
-  - DOMAIN-SUFFIX,ricksardinha.com
   - DOMAIN-SUFFIX,ricksfreeautorepairadvice.com
   - DOMAIN-SUFFIX,ricky-au-casinos.com
   - DOMAIN-SUFFIX,ricky-aus-casinos.com
@@ -570660,9 +570713,6 @@ payload:
   - DOMAIN-SUFFIX,riobet-zercalo777.ru
   - DOMAIN-SUFFIX,riobet-zerkalo.casino
   - DOMAIN-SUFFIX,riobet-zerkalo.cfd
-  - DOMAIN-SUFFIX,riobet-zerkalo-942.ru
-  - DOMAIN-SUFFIX,riobet-zerkalo-972.ru
-  - DOMAIN-SUFFIX,riobet-zerkalo-974.ru
   - DOMAIN-SUFFIX,riobet-zerkalo-rabochee.link
   - DOMAIN-SUFFIX,riobet-zfu76.cfd
   - DOMAIN-SUFFIX,riobet-zgy69.cfd
@@ -572068,6 +572118,7 @@ payload:
   - DOMAIN-SUFFIX,riobetcasino-whu.top
   - DOMAIN-SUFFIX,riobetcasino-whxa.top
   - DOMAIN-SUFFIX,riobetcasino-wioe.top
+  - DOMAIN-SUFFIX,riobetcasino-wj.xyz
   - DOMAIN-SUFFIX,riobetcasino-wju.top
   - DOMAIN-SUFFIX,riobetcasino-wkz.top
   - DOMAIN-SUFFIX,riobetcasino-wle.top
@@ -574703,7 +574754,6 @@ payload:
   - DOMAIN-SUFFIX,roibetscasino365.com
   - DOMAIN-SUFFIX,roibetss.com
   - DOMAIN-SUFFIX,roja-bet.net
-  - DOMAIN-SUFFIX,roja-bet-chile.com
   - DOMAIN-SUFFIX,rojabet.cl
   - DOMAIN-SUFFIX,rojabet.com
   - DOMAIN-SUFFIX,rojabet.lat
@@ -575781,6 +575831,7 @@ payload:
   - DOMAIN-SUFFIX,romabet267.com
   - DOMAIN-SUFFIX,romabet270.com
   - DOMAIN-SUFFIX,romabet800.com
+  - DOMAIN-SUFFIX,romabet851.com
   - DOMAIN-SUFFIX,romabet913.com
   - DOMAIN-SUFFIX,romabetaff.com
   - DOMAIN-SUFFIX,romabetcasino.com
@@ -577365,7 +577416,6 @@ payload:
   - DOMAIN-SUFFIX,royal-reels-casino.icu
   - DOMAIN-SUFFIX,royal-reels-casino.info
   - DOMAIN-SUFFIX,royal-reels-casino.link
-  - DOMAIN-SUFFIX,royal-reels-casino.live
   - DOMAIN-SUFFIX,royal-reels-casino.one
   - DOMAIN-SUFFIX,royal-reels-casino.sbs
   - DOMAIN-SUFFIX,royal-reels-casino.top
@@ -586002,6 +586052,7 @@ payload:
   - DOMAIN-SUFFIX,sc88vip.casino
   - DOMAIN-SUFFIX,sc88vip.xyz
   - DOMAIN-SUFFIX,sc88win.xyz
+  - DOMAIN-SUFFIX,sc88wo5rev.com
   - DOMAIN-SUFFIX,sc89.casino
   - DOMAIN-SUFFIX,sc8i.casino
   - DOMAIN-SUFFIX,sc99.casino
@@ -587300,6 +587351,7 @@ payload:
   - DOMAIN-SUFFIX,selector385ggcasino-tar.top
   - DOMAIN-SUFFIX,selector462casino.top
   - DOMAIN-SUFFIX,selector653.casino
+  - DOMAIN-SUFFIX,selector777casino.top
   - DOMAIN-SUFFIX,selector9ee.casino
   - DOMAIN-SUFFIX,selector9md.casino
   - DOMAIN-SUFFIX,selectoraw9.casino
@@ -592798,7 +592850,6 @@ payload:
   - DOMAIN-SUFFIX,skailerslots.cz
   - DOMAIN-SUFFIX,skalapay-slots.cfd
   - DOMAIN-SUFFIX,skalwin-wara.com
-  - DOMAIN-SUFFIX,skamarbetsregeringen.se
   - DOMAIN-SUFFIX,skandalotopos.gr
   - DOMAIN-SUFFIX,skandi-hausbett.de
   - DOMAIN-SUFFIX,skate-casino.com
@@ -593945,7 +593996,6 @@ payload:
   - DOMAIN-SUFFIX,slot-bonus-now.click
   - DOMAIN-SUFFIX,slot-bonus-today.click
   - DOMAIN-SUFFIX,slot-bookofdead.com
-  - DOMAIN-SUFFIX,slot-bot.com
   - DOMAIN-SUFFIX,slot-bot.io
   - DOMAIN-SUFFIX,slot-bound.wiki
   - DOMAIN-SUFFIX,slot-bounty-blackjack.store
@@ -595600,9 +595650,6 @@ payload:
   - DOMAIN-SUFFIX,slot888.bet
   - DOMAIN-SUFFIX,slot888.monster
   - DOMAIN-SUFFIX,slot888.today
-  - DOMAIN-SUFFIX,slot888-88.info
-  - DOMAIN-SUFFIX,slot888-88.net
-  - DOMAIN-SUFFIX,slot888-88.org
   - DOMAIN-SUFFIX,slot888-app.net
   - DOMAIN-SUFFIX,slot888-bangla.asia
   - DOMAIN-SUFFIX,slot888-best.com
@@ -598041,7 +598088,6 @@ payload:
   - DOMAIN-SUFFIX,slotonline-th.com
   - DOMAIN-SUFFIX,slotonline-thailand.net
   - DOMAIN-SUFFIX,slotonline-upufa.com
-  - DOMAIN-SUFFIX,slotonline-vio5000.com
   - DOMAIN-SUFFIX,slotonline-vip.com
   - DOMAIN-SUFFIX,slotonline-win.com
   - DOMAIN-SUFFIX,slotonline-x.com
@@ -600307,6 +600353,7 @@ payload:
   - DOMAIN-SUFFIX,slotsdoghouse.com
   - DOMAIN-SUFFIX,slotsdon.bet
   - DOMAIN-SUFFIX,slotsdon.casino
+  - DOMAIN-SUFFIX,slotsdon-casino.com
   - DOMAIN-SUFFIX,slotsdon-fr.org
   - DOMAIN-SUFFIX,slotsdoncasino.mx
   - DOMAIN-SUFFIX,slotsdoncasino.net
@@ -600975,6 +601022,7 @@ payload:
   - DOMAIN-SUFFIX,slotsgoldzone.sbs
   - DOMAIN-SUFFIX,slotsgood.com
   - DOMAIN-SUFFIX,slotsgopay.com
+  - DOMAIN-SUFFIX,slotsgopay.xyz
   - DOMAIN-SUFFIX,slotsgovip.xyz
   - DOMAIN-SUFFIX,slotsgp.club
   - DOMAIN-SUFFIX,slotsgp.xyz
@@ -605324,7 +605372,6 @@ payload:
   - DOMAIN-SUFFIX,solcasino3421.com
   - DOMAIN-SUFFIX,solcasino3429.com
   - DOMAIN-SUFFIX,solcasino3430.com
-  - DOMAIN-SUFFIX,solcasino3435.com
   - DOMAIN-SUFFIX,solcasino3437.com
   - DOMAIN-SUFFIX,solcasino3438.com
   - DOMAIN-SUFFIX,solcasino3439.com
@@ -605530,6 +605577,7 @@ payload:
   - DOMAIN-SUFFIX,solotogel.com
   - DOMAIN-SUFFIX,solotogel.org
   - DOMAIN-SUFFIX,solotogel.site
+  - DOMAIN-SUFFIX,solotogelbisa.com
   - DOMAIN-SUFFIX,solotogelcc.com
   - DOMAIN-SUFFIX,solotogelggrtp.com
   - DOMAIN-SUFFIX,solotogeljuara.com
@@ -609397,7 +609445,6 @@ payload:
   - DOMAIN-SUFFIX,spingreencasinopl.com
   - DOMAIN-SUFFIX,spingreencasinos.com
   - DOMAIN-SUFFIX,spingreenwin-de.com
-  - DOMAIN-SUFFIX,spingta.com
   - DOMAIN-SUFFIX,spingtniewin-es.com
   - DOMAIN-SUFFIX,spinharta2.com
   - DOMAIN-SUFFIX,spinharta4.com
@@ -611689,6 +611736,7 @@ payload:
   - DOMAIN-SUFFIX,spinto-casino22.online
   - DOMAIN-SUFFIX,spinto-casino262.buzz
   - DOMAIN-SUFFIX,spinto-casino28.pro
+  - DOMAIN-SUFFIX,spinto-casino29.click
   - DOMAIN-SUFFIX,spinto-casino31.click
   - DOMAIN-SUFFIX,spinto-casino34.cfd
   - DOMAIN-SUFFIX,spinto-casino45.top
@@ -618916,11 +618964,13 @@ payload:
   - DOMAIN-SUFFIX,superbetin-casino.com
   - DOMAIN-SUFFIX,superbetin-dinosaur.vip
   - DOMAIN-SUFFIX,superbetin-direktgir.icu
+  - DOMAIN-SUFFIX,superbetin-eris724.com
   - DOMAIN-SUFFIX,superbetin-erisimresmi724.com
   - DOMAIN-SUFFIX,superbetin-eylul2026giris.top
   - DOMAIN-SUFFIX,superbetin-fast.vip
   - DOMAIN-SUFFIX,superbetin-fast-adresi.icu
   - DOMAIN-SUFFIX,superbetin-g.com
+  - DOMAIN-SUFFIX,superbetin-g.pro
   - DOMAIN-SUFFIX,superbetin-gir2026.icu
   - DOMAIN-SUFFIX,superbetin-giris.cam
   - DOMAIN-SUFFIX,superbetin-giris.info
@@ -623289,6 +623339,7 @@ payload:
   - DOMAIN-SUFFIX,tambet322.com
   - DOMAIN-SUFFIX,tambet324.com
   - DOMAIN-SUFFIX,tambet325.com
+  - DOMAIN-SUFFIX,tambet327.com
   - DOMAIN-SUFFIX,tambet328.com
   - DOMAIN-SUFFIX,tambet330.com
   - DOMAIN-SUFFIX,tambet331.com
@@ -625207,6 +625258,7 @@ payload:
   - DOMAIN-SUFFIX,templenile-casino.fi
   - DOMAIN-SUFFIX,templenile-casino.uk
   - DOMAIN-SUFFIX,templeofgames.com
+  - DOMAIN-SUFFIX,templeslots-uk.com
   - DOMAIN-SUFFIX,templodeslots.es
   - DOMAIN-SUFFIX,templodeslots.info
   - DOMAIN-SUFFIX,templopg-bet.com
@@ -626749,7 +626801,6 @@ payload:
   - DOMAIN-SUFFIX,the-outlier.org
   - DOMAIN-SUFFIX,the-palm-beach-casino.com
   - DOMAIN-SUFFIX,the-pelican-casino.pl
-  - DOMAIN-SUFFIX,the-phone-casino.com
   - DOMAIN-SUFFIX,the-pixxybet.com
   - DOMAIN-SUFFIX,the-places-between.com
   - DOMAIN-SUFFIX,the-playojo-casino.com
@@ -634002,6 +634053,7 @@ payload:
   - DOMAIN-SUFFIX,topcasinos.store
   - DOMAIN-SUFFIX,topcasinos.top
   - DOMAIN-SUFFIX,topcasinos.win
+  - DOMAIN-SUFFIX,topcasinos.xyz
   - DOMAIN-SUFFIX,topcasinos-ar.com
   - DOMAIN-SUFFIX,topcasinos-bestbonus.com
   - DOMAIN-SUFFIX,topcasinos-canada.com
@@ -635570,6 +635622,7 @@ payload:
   - DOMAIN-SUFFIX,toto919jp.lol
   - DOMAIN-SUFFIX,toto919link.com
   - DOMAIN-SUFFIX,toto99.asia
+  - DOMAIN-SUFFIX,toto99.biz
   - DOMAIN-SUFFIX,toto99.shop
   - DOMAIN-SUFFIX,toto99.top
   - DOMAIN-SUFFIX,toto99.vip
@@ -637590,6 +637643,7 @@ payload:
   - DOMAIN-SUFFIX,trendbet-yeninesil-platform.lat
   - DOMAIN-SUFFIX,trendbet-yeniportal.lat
   - DOMAIN-SUFFIX,trendbet531.com
+  - DOMAIN-SUFFIX,trendbet533.com
   - DOMAIN-SUFFIX,trendbet535.com
   - DOMAIN-SUFFIX,trendfancy.info
   - DOMAIN-SUFFIX,trending.casino
@@ -638137,6 +638191,7 @@ payload:
   - DOMAIN-SUFFIX,trjojobet-giris.com
   - DOMAIN-SUFFIX,trjojobet-giris.icu
   - DOMAIN-SUFFIX,trjojobet-girisi.icu
+  - DOMAIN-SUFFIX,trjojobet-girisleri.com
   - DOMAIN-SUFFIX,trjojobet-guncel.org
   - DOMAIN-SUFFIX,trjojobet-guvenilirgirisadresi.com
   - DOMAIN-SUFFIX,trjojobet-offical.icu
@@ -640138,7 +640193,6 @@ payload:
   - DOMAIN-SUFFIX,turboslot-bonusu.icu
   - DOMAIN-SUFFIX,turboslot-girisimiz.icu
   - DOMAIN-SUFFIX,turboslot-girislinki.icu
-  - DOMAIN-SUFFIX,turboslot-guncelgiris.icu
   - DOMAIN-SUFFIX,turboslot-org.icu
   - DOMAIN-SUFFIX,turboslot-resmi.top
   - DOMAIN-SUFFIX,turboslot-resmigiris2026.icu
@@ -641890,7 +641944,6 @@ payload:
   - DOMAIN-SUFFIX,twintcasinosschweiz.ch
   - DOMAIN-SUFFIX,twintech-china.com
   - DOMAIN-SUFFIX,twintech3d.com
-  - DOMAIN-SUFFIX,twintinfo-web82720.help
   - DOMAIN-SUFFIX,twintown-plumbing.com
   - DOMAIN-SUFFIX,twintschutzen-73729.help
   - DOMAIN-SUFFIX,twintschweizcasino.ch
@@ -645974,6 +646027,8 @@ payload:
   - DOMAIN-SUFFIX,ug88.store
   - DOMAIN-SUFFIX,ug88-casino.com
   - DOMAIN-SUFFIX,ug888.casino
+  - DOMAIN-SUFFIX,ug8888.biz
+  - DOMAIN-SUFFIX,ug88vn.bet
   - DOMAIN-SUFFIX,ug8deluxe.com
   - DOMAIN-SUFFIX,ug8slots.online
   - DOMAIN-SUFFIX,ug9.casino
@@ -646814,7 +646869,6 @@ payload:
   - DOMAIN-SUFFIX,ultima-spin.xyz
   - DOMAIN-SUFFIX,ultima-web.xyz
   - DOMAIN-SUFFIX,ultimacasino.co
-  - DOMAIN-SUFFIX,ultimacasino.com
   - DOMAIN-SUFFIX,ultimacasinopages.com
   - DOMAIN-SUFFIX,ultimamarkets.com
   - DOMAIN-SUFFIX,ultimatbet.net
@@ -647029,6 +647083,7 @@ payload:
   - DOMAIN-SUFFIX,ultrabet831.com
   - DOMAIN-SUFFIX,ultrabet832.com
   - DOMAIN-SUFFIX,ultrabet833.com
+  - DOMAIN-SUFFIX,ultrabet834.com
   - DOMAIN-SUFFIX,ultrabet835.com
   - DOMAIN-SUFFIX,ultrabet837.com
   - DOMAIN-SUFFIX,ultrabet838.com
@@ -651126,7 +651181,6 @@ payload:
   - DOMAIN-SUFFIX,vaobong88.bet
   - DOMAIN-SUFFIX,vaobong88.pro
   - DOMAIN-SUFFIX,vaohitclub.me
-  - DOMAIN-SUFFIX,vaoku.net
   - DOMAIN-SUFFIX,vaoroitvx.com
   - DOMAIN-SUFFIX,vaosbobetslot.com
   - DOMAIN-SUFFIX,vaovchin.com
@@ -651614,7 +651668,6 @@ payload:
   - DOMAIN-SUFFIX,vavada-casino015.fun
   - DOMAIN-SUFFIX,vavada-casino0212.fun
   - DOMAIN-SUFFIX,vavada-casino0322.cyou
-  - DOMAIN-SUFFIX,vavada-casino04.com
   - DOMAIN-SUFFIX,vavada-casino040.cyou
   - DOMAIN-SUFFIX,vavada-casino083.cyou
   - DOMAIN-SUFFIX,vavada-casino1.fun
@@ -655509,7 +655562,6 @@ payload:
   - DOMAIN-SUFFIX,vemdepix.bet
   - DOMAIN-SUFFIX,vemicasinoonline.com
   - DOMAIN-SUFFIX,ven-1xbet.com
-  - DOMAIN-SUFFIX,venas-bet.com
   - DOMAIN-SUFFIX,venceu.com
   - DOMAIN-SUFFIX,vendorpokeriosbet.lat
   - DOMAIN-SUFFIX,venebet365.com
@@ -657255,6 +657307,7 @@ payload:
   - DOMAIN-SUFFIX,vf99.casino
   - DOMAIN-SUFFIX,vf9988.com
   - DOMAIN-SUFFIX,vf999.casino
+  - DOMAIN-SUFFIX,vfaa6.net
   - DOMAIN-SUFFIX,vfar-casino.buzz
   - DOMAIN-SUFFIX,vfaw-casino.buzz
   - DOMAIN-SUFFIX,vfbet3.cc
@@ -657271,6 +657324,7 @@ payload:
   - DOMAIN-SUFFIX,vfs.casino
   - DOMAIN-SUFFIX,vfsongbai5.com
   - DOMAIN-SUFFIX,vft.casino
+  - DOMAIN-SUFFIX,vfttaa.net
   - DOMAIN-SUFFIX,vfun88.com
   - DOMAIN-SUFFIX,vg-slot.org
   - DOMAIN-SUFFIX,vg-slots.com
@@ -659505,7 +659559,6 @@ payload:
   - DOMAIN-SUFFIX,viperwins-casino.com
   - DOMAIN-SUFFIX,vipf8.casino
   - DOMAIN-SUFFIX,vipfdg44554.com
-  - DOMAIN-SUFFIX,vipfloralandweddings.com
   - DOMAIN-SUFFIX,vipfun66.com
   - DOMAIN-SUFFIX,vipfun68.com
   - DOMAIN-SUFFIX,vipfun78.com
@@ -660543,6 +660596,7 @@ payload:
   - DOMAIN-SUFFIX,viuviucasinoplay.com
   - DOMAIN-SUFFIX,viuviucasinos-nl.com
   - DOMAIN-SUFFIX,viuviunederlandcasino.com
+  - DOMAIN-SUFFIX,viv69.vip
   - DOMAIN-SUFFIX,viva-bet.one
   - DOMAIN-SUFFIX,viva-fiesta-slot.com
   - DOMAIN-SUFFIX,viva-fortunes.casino
@@ -662788,7 +662842,6 @@ payload:
   - DOMAIN-SUFFIX,vodkacasinocasino.sbs
   - DOMAIN-SUFFIX,vodkacasinocasino.top
   - DOMAIN-SUFFIX,vodkacasinoct7.click
-  - DOMAIN-SUFFIX,vodkacasinogo.ru
   - DOMAIN-SUFFIX,vodkacasinohub.online
   - DOMAIN-SUFFIX,vodkacasinoigrat3.ru
   - DOMAIN-SUFFIX,vodkacasinoj52.top
@@ -664900,6 +664953,7 @@ payload:
   - DOMAIN-SUFFIX,vsbet30.com
   - DOMAIN-SUFFIX,vsbet53.com
   - DOMAIN-SUFFIX,vsbet60.com
+  - DOMAIN-SUFFIX,vsbet7mx.com
   - DOMAIN-SUFFIX,vsbetm94.com
   - DOMAIN-SUFFIX,vsbetonline-vn.net
   - DOMAIN-SUFFIX,vsbetplay-vn.com
@@ -668111,7 +668165,6 @@ payload:
   - DOMAIN-SUFFIX,wajegame.com
   - DOMAIN-SUFFIX,wajib-megaslot288.com
   - DOMAIN-SUFFIX,wajib-mpocasino.xyz
-  - DOMAIN-SUFFIX,wajib-slot16.com
   - DOMAIN-SUFFIX,wajib4d.xyz
   - DOMAIN-SUFFIX,wajibdewatogel.xyz
   - DOMAIN-SUFFIX,wajibnaik.store
@@ -671378,7 +671431,6 @@ payload:
   - DOMAIN-SUFFIX,whbets.xyz
   - DOMAIN-SUFFIX,whc.casino
   - DOMAIN-SUFFIX,whddsz.com
-  - DOMAIN-SUFFIX,wheatstatewineco.com
   - DOMAIN-SUFFIX,wheatstoneministries.com
   - DOMAIN-SUFFIX,wheel-out-casino.app
   - DOMAIN-SUFFIX,wheel-out-casino.com
@@ -678418,7 +678470,6 @@ payload:
   - DOMAIN-SUFFIX,wings-refuge.com
   - DOMAIN-SUFFIX,wings-sea.ru
   - DOMAIN-SUFFIX,wings-seminars.com
-  - DOMAIN-SUFFIX,wings-sfc.hk
   - DOMAIN-SUFFIX,wings-shack.com
   - DOMAIN-SUFFIX,wings-site.ru
   - DOMAIN-SUFFIX,wings-snob.site
@@ -678619,6 +678670,7 @@ payload:
   - DOMAIN-SUFFIX,winidn-c.com
   - DOMAIN-SUFFIX,winidn-com.com
   - DOMAIN-SUFFIX,winidnbets.com
+  - DOMAIN-SUFFIX,winie.io
   - DOMAIN-SUFFIX,winienma-24.pl
   - DOMAIN-SUFFIX,winienma-workspace.com
   - DOMAIN-SUFFIX,winify-spzoo.com
@@ -681032,7 +681084,6 @@ payload:
   - DOMAIN-SUFFIX,winrar-center.com
   - DOMAIN-SUFFIX,winrar-chest.site
   - DOMAIN-SUFFIX,winrar-client.com
-  - DOMAIN-SUFFIX,winrar-cloud.com
   - DOMAIN-SUFFIX,winrar-com.cn
   - DOMAIN-SUFFIX,winrar-compact.site
   - DOMAIN-SUFFIX,winrar-cracks.com
@@ -682728,7 +682779,6 @@ payload:
   - DOMAIN-SUFFIX,winterberg-urlaub.com
   - DOMAIN-SUFFIX,winterberg-urlaub.de
   - DOMAIN-SUFFIX,winterberg-vakantie.nl
-  - DOMAIN-SUFFIX,winterberger-kraeuterwerkstatt.com
   - DOMAIN-SUFFIX,winterbets.pl
   - DOMAIN-SUFFIX,winterbierfestival-wormer.nl
   - DOMAIN-SUFFIX,winterbierheld-welt.org
@@ -685363,6 +685413,7 @@ payload:
   - DOMAIN-SUFFIX,wip89.bet
   - DOMAIN-SUFFIX,wipbet.com
   - DOMAIN-SUFFIX,wipbet510.com
+  - DOMAIN-SUFFIX,wipbet521.com
   - DOMAIN-SUFFIX,wipvin.casino
   - DOMAIN-SUFFIX,wipwincasino.com
   - DOMAIN-SUFFIX,wipwup9.store
@@ -689670,6 +689721,7 @@ payload:
   - DOMAIN-SUFFIX,x9s.casino
   - DOMAIN-SUFFIX,x9v.casino
   - DOMAIN-SUFFIX,x9zu0-betj0-rbpaia.work
+  - DOMAIN-SUFFIX,xa692.org
   - DOMAIN-SUFFIX,xa7.casino
   - DOMAIN-SUFFIX,xa88.casino
   - DOMAIN-SUFFIX,xa888casino.com
@@ -692358,6 +692410,7 @@ payload:
   - DOMAIN-SUFFIX,yaarwin-india.xyz
   - DOMAIN-SUFFIX,yaarwin-play.com
   - DOMAIN-SUFFIX,yaarwin-signup.com
+  - DOMAIN-SUFFIX,yaarwins-vip.online
   - DOMAIN-SUFFIX,yaarwins-vip01.com
   - DOMAIN-SUFFIX,yaas-casino.net
   - DOMAIN-SUFFIX,yaascasino.net
@@ -698391,6 +698444,7 @@ payload:
   - DOMAIN-SUFFIX,zbd.casino
   - DOMAIN-SUFFIX,zben77.casino
   - DOMAIN-SUFFIX,zben77.poker
+  - DOMAIN-SUFFIX,zbet.archi
   - DOMAIN-SUFFIX,zbet.casino
   - DOMAIN-SUFFIX,zbet.com
   - DOMAIN-SUFFIX,zbet.dev
@@ -698459,6 +698513,7 @@ payload:
   - DOMAIN-SUFFIX,zbetcasino.top
   - DOMAIN-SUFFIX,zbetcasino.xyz
   - DOMAIN-SUFFIX,zbetcfd.casino
+  - DOMAIN-SUFFIX,zbetchinhhang.com
   - DOMAIN-SUFFIX,zbetfree.casino
   - DOMAIN-SUFFIX,zbetme.casino
   - DOMAIN-SUFFIX,zbetonline.bet
@@ -698667,7 +698722,6 @@ payload:
   - DOMAIN-SUFFIX,zegnabetcasino.com
   - DOMAIN-SUFFIX,zeig.casino
   - DOMAIN-SUFFIX,zeitgeschichte-harsewinkel.de
-  - DOMAIN-SUFFIX,zeitgewinn-bildung.de
   - DOMAIN-SUFFIX,zeka-casino.com
   - DOMAIN-SUFFIX,zell-am-see-casino.com
   - DOMAIN-SUFFIX,zellamsee-casino.com
@@ -699146,6 +699200,7 @@ payload:
   - DOMAIN-SUFFIX,zerkalo-leonbets-j3mp7.lol
   - DOMAIN-SUFFIX,zerkalo-leonbets-j7e12.xyz
   - DOMAIN-SUFFIX,zerkalo-leonbets-jd2d.click
+  - DOMAIN-SUFFIX,zerkalo-leonbets-jnwfp.xyz
   - DOMAIN-SUFFIX,zerkalo-leonbets-js7on.blog
   - DOMAIN-SUFFIX,zerkalo-leonbets-jua46.xyz
   - DOMAIN-SUFFIX,zerkalo-leonbets-l2db.lol
@@ -699173,6 +699228,7 @@ payload:
   - DOMAIN-SUFFIX,zerkalo-leonbets-pjk95.sbs
   - DOMAIN-SUFFIX,zerkalo-leonbets-pu7w.buzz
   - DOMAIN-SUFFIX,zerkalo-leonbets-qevg.xyz
+  - DOMAIN-SUFFIX,zerkalo-leonbets-qnube.xyz
   - DOMAIN-SUFFIX,zerkalo-leonbets-r9znd.sbs
   - DOMAIN-SUFFIX,zerkalo-leonbets-rsu5w.xyz
   - DOMAIN-SUFFIX,zerkalo-leonbets-ssjr.xyz
