@@ -5,10 +5,10 @@
 # Issues: https://github.com/hagezi/dns-blocklists/issues
 # Disclaimer: https://github.com/hagezi/dns-blocklists/blob/main/README.md#disclaimer
 # Expires: 8 hours
-# Last modified: 20 Dec 2026 14:30 UTC
-# Version: 2026.1220.1430.50
+# Last modified: 25 Dec 2026 22:19 UTC
+# Version: 2026.1225.2219.27
 # Syntax: Domains Wildcard (without subdomains)
-# Number of entries: 960
+# Number of entries: 959
 #
 # OpenClash AdBlock: https://github.com/kkutekuto/openclash_adblock 
 
@@ -282,7 +282,6 @@ payload:
   - DOMAIN-SUFFIX,p19-ttam-sg.ibyteimg.com
   - DOMAIN-SUFFIX,p19-ttam-va.ibyteimg.com
   - DOMAIN-SUFFIX,tiktok-perf.mncdn.com
-  - DOMAIN-SUFFIX,rtlog16-normal-useastred.tiktokv.eu.intern.schreinereistumpf.de
   - DOMAIN-SUFFIX,abtest-ch.snssdk.com
   - DOMAIN-SUFFIX,analytics.snssdk.com
   - DOMAIN-SUFFIX,applog.snssdk.com
